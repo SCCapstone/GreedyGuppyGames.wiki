@@ -10,5 +10,5 @@ I have long had a passion for computer games and the communities that they build
 ### Oliver:
 
 
-### Tristan: https://cdn.discordapp.com/attachments/461632686914535426/749009207927373874/IMG_20200716_150517.jpg
+### Tristan:
 
