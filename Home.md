@@ -1,4 +1,4 @@
-# Welcome to the GreedyGuppyGames wiki!
+### **Welcome to the GreedyGuppyGames wiki!**
 
 ### Main
 * [Home](https://github.com/SCCapstone/GreedyGuppyGames/wiki)
