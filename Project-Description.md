@@ -4,3 +4,4 @@ Tower Upgrades
 Achievements
 3 maps of different difficulty
 randomly generated maps
+Dynamic Progression
