@@ -14,7 +14,7 @@ I have long had a passion for games and the communities that they build. Having 
 
 I am Oliver Mills and have been passionate about games since I was younger. I started out playing games on my Super Nintendo when I was younger and have transformed that to having multiple systems as well as a custom built computer. I played League of Legends competitively at Ohio State for a little while until I ultimately left school and joined the Air Force. Since then my love for gaming and its community has evolved and I hope it continues to grow in the future.
 
-My log info for this project can be seen [here](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Oliver's-Log)
+My log info for this project can be seen [here](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Oliver's-Log).
 
 ### Tristan:
 ![](https://cdn.discordapp.com/attachments/461632686914535426/749011944802877460/reeee.jpg)
