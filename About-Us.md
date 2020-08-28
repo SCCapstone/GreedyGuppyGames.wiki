@@ -15,4 +15,4 @@ I have long had a passion for games and the communities that they build. Having 
 I am Oliver Mills and have been
 
 ### Tristan:
-
+![](https://cdn.discordapp.com/attachments/461632686914535426/749011944802877460/reeee.jpg)
