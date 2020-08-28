@@ -1,3 +1,5 @@
+### Goals for the project
+
 A grid based space 2D tower defense game built in Unity using C#.
 
 Tower Upgrades
