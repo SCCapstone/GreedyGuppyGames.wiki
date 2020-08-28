@@ -1,19 +1,13 @@
 ### Main
 
-[Home](https://github.com/SCCapstone/GreedyGuppyGames/wiki)
-
-[About Us](https://github.com/SCCapstone/GreedyGuppyGames/wiki/About-Us)
-
-[Project Description](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Project-Description)
-
-[Team Organization](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Team-Organization)
+* [Home](https://github.com/SCCapstone/GreedyGuppyGames/wiki)
+* [About Us](https://github.com/SCCapstone/GreedyGuppyGames/wiki/About-Us)
+* [Project Description](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Project-Description)
+* [Team Organization](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Team-Organization)
 
 ### Logs
 
-[Bennett's Log](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Bennett's-Log)
-
-[Jacob's Log](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Jacob's-Log)
-
-[Oliver's Log](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Oliver's-Log)
-
-[Tristan's Log](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Tristan's-Log)
+* [Bennett's Log](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Bennett's-Log)
+* [Jacob's Log](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Jacob's-Log)
+* [Oliver's Log](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Oliver's-Log)
+* [Tristan's Log](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Tristan's-Log)
