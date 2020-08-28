@@ -1,4 +1,4 @@
-### Team Meeting Information
+### Team Meeting Information:
 
 Meeting Times: Fridays at 2:30 PM
 
