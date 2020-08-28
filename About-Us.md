@@ -2,7 +2,7 @@ Bennett: I have long had a passion for computer games and the communities that t
 
 Chris:
 
-Jacob:
+Jacob: https://github.com/SCCapstone/GreedyGuppyGames/wiki/Jacob's-Log
 
 Oliver:
 
