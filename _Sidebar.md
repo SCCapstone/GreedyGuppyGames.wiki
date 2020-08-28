@@ -1,3 +1,5 @@
+### Main
+
 [Home](https://github.com/SCCapstone/GreedyGuppyGames/wiki)
 
 [About Us](https://github.com/SCCapstone/GreedyGuppyGames/wiki/About-Us)
@@ -5,6 +7,8 @@
 [Project Description](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Project-Description)
 
 [Team Organization](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Team-Organization)
+
+### Logs
 
 [Bennett's Log](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Bennett's-Log)
 
