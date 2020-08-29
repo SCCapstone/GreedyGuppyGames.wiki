@@ -1,3 +1,19 @@
 # Oliver's Log
 
-## 8/21/2020 - 9/6/2020
+## 8/19/2020
+* I recruited members to form our group
+* I created the discord to start team communications
+
+## 8/21/2020
+* I created milestones for the project
+
+## 8/25/2020
+* I did a little general research on tower defense games with the most useful sites being [here](http://www.digitallydownloaded.net/2011/03/what-makes-good-tower-defence-game.html), [here](https://www.youtube.com/watch?v=f6KTtb1r1lg), and [here](http://julian.togelius.com/Avery2011Computational.pdf)
+
+## 8/26/2020
+* I watched videos 1-11 in series on how to make a tower defense game on YouTube for both understanding how to use Unity / C# and to get basic ideas
+* YouTube playlist link is [here](https://www.youtube.com/playlist?list=PLPV2KyIb3jR4u5jX8za5iU1cqnQPmbzG0)
+
+## 8/27/2020
+* I watched videos 12-15 in the same series as above with the link [here](https://www.youtube.com/playlist?list=PLPV2KyIb3jR4u5jX8za5iU1cqnQPmbzG0)
+
