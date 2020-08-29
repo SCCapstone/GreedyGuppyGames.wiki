@@ -4,6 +4,9 @@
 * I recruited members to form our group
 * I created the discord to start team communications
 
+## 8/20/2020
+* We had our first meeting on discord to discuss what we wanted to make for a game as well as some introductions
+
 ## 8/21/2020
 * I created milestones for the project
 
@@ -17,3 +20,8 @@
 ## 8/27/2020
 * I watched videos 12-15 in the same series as above with the link [here](https://www.youtube.com/playlist?list=PLPV2KyIb3jR4u5jX8za5iU1cqnQPmbzG0)
 
+## 8/28/2020
+* I created the Project Description portion of the wiki
+* I created my portion of the about us section on the wiki
+* I created my log on the wiki and filled in what I have done previously
+* We discussed the Form Teams and Personas milestones in the meeting today
