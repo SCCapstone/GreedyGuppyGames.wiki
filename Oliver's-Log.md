@@ -23,3 +23,6 @@
 * I created my portion of the about us section on the wiki
 * I created my log on the wiki and filled in what I have done previously
 * We discussed the Form Teams and Personas milestones in the meeting today
+
+## 8/29/2020
+* I watched video 15 in the same series as above with the link [here](https://www.youtube.com/playlist?list=PLPV2KyIb3jR4u5jX8za5iU1cqnQPmbzG0)
