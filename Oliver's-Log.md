@@ -16,7 +16,7 @@
 * YouTube playlist link is [here](https://www.youtube.com/playlist?list=PLPV2KyIb3jR4u5jX8za5iU1cqnQPmbzG0)
 
 ## 8/27/2020
-* I watched videos 12-15 in the same series as above with the link [here](https://www.youtube.com/playlist?list=PLPV2KyIb3jR4u5jX8za5iU1cqnQPmbzG0)
+* I watched videos 12-14 in the same series as above with the link [here](https://www.youtube.com/playlist?list=PLPV2KyIb3jR4u5jX8za5iU1cqnQPmbzG0)
 
 ## 8/28/2020
 * I created the Project Description portion of the wiki
