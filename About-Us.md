@@ -5,9 +5,14 @@ I have long had a passion for games and the communities that they build. Having 
 
 ### Chris:
 
+Coming soon...
+
 
 ### Jacob:
- https://github.com/SCCapstone/GreedyGuppyGames/wiki/Jacob's-Log
+![image](https://cdn.discordapp.com/attachments/737829088454246433/749710427524562960/image.jpg)
+
+I am very enthusiastic about video games, computers, electronics and vehicles. My first console was a Game Boy, I remember having to play under a light to be able to see it at night (Kids these days will never understand the struggle). I love building computers, I just get this sense of fulfillment when it's completed and boots for the first time. I also mod/repair various electronics (Game Boy's, DS's, PS Vita's). I modded my PS Vita and found a plethora of user made games and that's actually how I decided that I wanted to do some type of game development, and how cool is it to be able to do so for our Senior project. 
+[Personal log](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Jacob's-Log)
 
 ### Oliver:
 ![](https://scontent-iad3-1.xx.fbcdn.net/v/t1.0-0/c0.0.206.206a/p206x206/20294208_1625432134147055_5655768098589543665_n.jpg?_nc_cat=106&_nc_sid=da31f3&_nc_ohc=vj7qJpKGokkAX_JwPL-&_nc_ht=scontent-iad3-1.xx&oh=e13da3179cdd251b0081e818fbfb1eb7&oe=5F6E0FC1)
