@@ -1,3 +1,3 @@
 Sep 6, 2020:
 
-I added my picture and information to the About Us page, made a custom sidebar for the wiki, and updated the home page with links to other pages. I also created a user persona and 2 stories. 
+I added my picture and information to the About Us page, made a custom sidebar for the wiki, and updated the home page with links to other pages. I also created a user persona with 3 stories. 
