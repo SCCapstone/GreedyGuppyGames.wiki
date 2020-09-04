@@ -13,8 +13,8 @@ To have fun and possibly get far in the campaign of the game, mainly play the ga
 
 ### Stories:
 
-* As Kevin, I want a game that is engaging but isn't too challenging that will keep my attention but not cause me to constantly retry levels.**
+* As Kevin, I want a game that is engaging but isn't too challenging that will keep my attention but not cause me to constantly retry levels.
 
-* As Kevin, I want a community for the games that I’m playing so that I can find popular strategies that will help me improve in a short amount of time**
+* As Kevin, I want a community for the games that I’m playing so that I can find popular strategies that will help me improve in a short amount of time
 
-* As Kevin, I want simplistic levels that aren’t too flashy and core gameplay mechanics that make sense to someone who isn’t intuned with modern gaming**
+* As Kevin, I want simplistic levels that aren’t too flashy and core gameplay mechanics that make sense to someone who isn’t intuned with modern gaming
