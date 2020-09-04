@@ -25,3 +25,4 @@ My log info for this project can be seen [here](https://github.com/SCCapstone/Gr
 
 ### Tristan:
 ![](https://cdn.discordapp.com/attachments/461632686914535426/749011944802877460/reeee.jpg)
+Howdy! Tristan here! Like others I've been playing video games passionately for the majority of my life, starting with Age of Empires and StarCraft 1 when I was around 5. Since then I've always had an interest in video games and computers in general, building my first one when I was 13 years old. I've been a part of many communities both small and large and hope to participate in many more. You can find my personal log [here](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Tristan's-Log). 
