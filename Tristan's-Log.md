@@ -1,4 +1,4 @@
-### September 6th Log: 
+# September 6th Log: 
 ## August 28th, 2020
 Began watching tutorial videos on Unity 2D
 ## August 29th, 2020
