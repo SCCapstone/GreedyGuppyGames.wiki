@@ -10,3 +10,4 @@
 * [Oliver's Log](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Oliver's-Log)
 * [Tristan's Log](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Tristan's-Log)
 ### Personas and User Stories
+* [Persona's](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Personas)
