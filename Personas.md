@@ -2,3 +2,4 @@
 * [Mia Holt](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Mia-Holt)
 * [Henry Hobby](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Henry-Hobby)
 * [Nancy Wilkerson](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Nancy-Wilkerson)
+* [Adam Smith](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Adam-Smith)
