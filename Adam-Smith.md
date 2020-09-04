@@ -12,8 +12,8 @@ To relax playing a simple game where he does not always have to put 100% focus.
 
 ### Stories:
 
-As Adam, I want simplicity in a game so that I can have something to focus on when I watch some shows with my wife.
+* As Adam, I want simplicity in a game so that I can have something to focus on when I watch some shows with my wife.
 
-As Adam, I want a game that I can pause if needed so that I can deal with any issue that comes up with my kid.
+* As Adam, I want a game that I can pause if needed so that I can deal with any issue that comes up with my kid.
 
-As Adam, I want to be able to choose how much effort I need to put into the game so that I can still feel challenged but not overwhelmed.
+* As Adam, I want to be able to choose how much effort I need to put into the game so that I can still feel challenged but not overwhelmed.
