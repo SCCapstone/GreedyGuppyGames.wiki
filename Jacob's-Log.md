@@ -1,8 +1,12 @@
-# Week of 8/16/2020
+# Week of 8/16/2020 - 8/22/2020
 * Began working on a Unity 2D game tutorial.
-# Week of 8/23/2020
+# Week of 8/23/2020 - 8/29/2020
 * Continued to work on Unity 2D game tutorial.
 * Watched a few Unity tutorial videos.
 * Contributed to my portion of the About Us page.
-# Week of 8/30/2020
-* 
+# Week of 8/30/2020 - 9/5/2020
+* Continued on Unity 2D game tutorial.
+* Watched design process, team work, github issues videos.
+* Created a persona with three short stories.
+# Week of 9/6/2020 - 9/12/2020
+...
