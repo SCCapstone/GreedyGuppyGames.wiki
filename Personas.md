@@ -3,3 +3,4 @@
 * [Henry Hobby](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Henry-Hobby)
 * [Nancy Wilkerson](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Nancy-Wilkerson)
 * [Adam Smith](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Adam-Smith)
+* [Kevin Mason](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Kevin-Manson)
