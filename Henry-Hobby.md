@@ -1,5 +1,3 @@
-# Henry Hobby
-
 ![](https://cdn.discordapp.com/attachments/650025280324370456/751523911858126888/Henry.png)
 
 ### Info: 
@@ -16,8 +14,8 @@ To have a good time
 
 ### Stories: 
 
-As Henry, I want an easy experience getting into a game, and want to leave the more complicated stuff for later.
+* As Henry, I want an easy experience getting into a game, and want to leave the more complicated stuff for later.
 
-As Henry, I want a game that can be talked about easily with friends.
+* As Henry, I want a game that can be talked about easily with friends.
 
-As Henry, I want a game that has few noticeable bugs
+* As Henry, I want a game that has few noticeable bugs
