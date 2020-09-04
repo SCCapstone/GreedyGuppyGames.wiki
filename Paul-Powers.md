@@ -1,5 +1,3 @@
-# Paul Powers
-
 ![](https://cdn.discordapp.com/attachments/650025280324370456/751521369770033252/depositphotos_178778156-stock-photo-18-year-old-teenage-boy.png)
 
 ### Info:
@@ -14,10 +12,10 @@ To get good at the game and find ways to achieve perfect victories.
 
 ### Stories:
 
-As Paul, I want a score at the end of the game to show how well I did.
+* As Paul, I want a score at the end of the game to show how well I did.
 
-As Paul, I want a way to quickly retry levels when my plan doesn’t work out so I can adapt quickly.
+* As Paul, I want a way to quickly retry levels when my plan doesn’t work out so I can adapt quickly.
 
-As Paul, I want a leaderboard to show others my high scores. 
+* As Paul, I want a leaderboard to show others my high scores. 
 
-As Paul, I would like each level to have a par score to show I am proficient at the game. 
+* As Paul, I would like each level to have a par score to show I am proficient at the game. 
