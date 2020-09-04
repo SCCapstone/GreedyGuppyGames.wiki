@@ -1,5 +1,3 @@
-# Adam Smith
-
 ![](https://cdn.discordapp.com/attachments/650025280324370456/751527291783217253/Adam.png)
 
 ### Info: 
