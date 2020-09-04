@@ -1,1 +1,1 @@
-//add persona pages to this hub
+* [Paul Powers](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Paul-Powers)
