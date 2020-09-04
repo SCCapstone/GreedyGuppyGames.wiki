@@ -26,3 +26,6 @@
 
 ## 8/29/2020
 * I watched video 15 in the same series as above with the link [here](https://www.youtube.com/playlist?list=PLPV2KyIb3jR4u5jX8za5iU1cqnQPmbzG0)
+
+## 9/3/2020
+* I created a first draft of a persona for the project
