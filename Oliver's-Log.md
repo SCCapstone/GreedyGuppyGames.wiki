@@ -1,3 +1,4 @@
+# Start - 9/6/2020
 ## 8/19/2020
 * I recruited members to form our group
 * I created the discord to start team communications
