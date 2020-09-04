@@ -5,7 +5,7 @@
 * [Team Organization](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Team-Organization)
 ### Logs
 * [Bennett's Log](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Bennett's-Log)
+* [Chris' Log](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Chris'-Log)
 * [Jacob's Log](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Jacob's-Log)
 * [Oliver's Log](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Oliver's-Log)
 * [Tristan's Log](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Tristan's-Log)
-* [Chris' Log](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Chris'-Log)
