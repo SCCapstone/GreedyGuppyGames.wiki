@@ -30,3 +30,5 @@
 
 ## 9/3/2020
 * I created a first draft of a persona for the project
+
+# 9/7/2020 - 9/13/2020
