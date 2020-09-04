@@ -4,7 +4,7 @@
 I have long had a passion for games and the communities that they build. Having been involved with various communities over the years and having had experience serving as Community Manager for a group of over 100,000 players I know just how much gaming can bring people together. I hope to continue the tradition of making games and help grow the larger gaming community. My personal log for this project can be found [here](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Bennett's-Log).
 
 ### Chris:
-![](http)
+![](https://cdn.discordapp.com/attachments/375402770481807362/751250531267117074/e471ab9d6347fd2eec624c2f5b968032.png)
 
 Hello! I am Christopher Kelbe and I have always had an affinity for games. Like most people, I started playing games as a kid and it eventually grew into a deeper appreciation for everything that makes games great. In college, my relationship to games deepened through competitive Smash Brothers and casually playing most other games, this helped me understand what I personally enjoy in games and I hope that I can contribute more to people out there like me! 
 My log can be found [here](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Chris'-Log)
