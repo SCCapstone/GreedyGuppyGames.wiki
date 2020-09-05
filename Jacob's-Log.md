@@ -6,7 +6,9 @@
 * Contributed to my portion of the About Us page.
 # Week of 8/30/2020 - 9/5/2020
 * Continued on Unity 2D game tutorial.
+* Started working on Unity 3D game tutorial.
 * Watched design process, team work, github issues videos.
 * Created a persona with three short stories.
+* Started search for game assets.
 # Week of 9/6/2020 - 9/12/2020
 ...
