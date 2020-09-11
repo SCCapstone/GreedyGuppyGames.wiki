@@ -38,3 +38,6 @@
 
 ## 9/10/2020
 * I made possible upgrade lists and what models can go with each upgrade [here](https://docs.google.com/document/d/11Ery8xhZyxy70DyWj33Oodf6GIn0CButQjHjjZM5gGo/edit)
+
+## 9/11/2020
+* I updated the list from yesterday some more
