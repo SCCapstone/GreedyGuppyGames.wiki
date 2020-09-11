@@ -19,4 +19,4 @@ As Nancy, I would be inclined to play a game that had a tutorial, that could sho
 
 As Nancy, I want to be able to save my progress in a level and come back days later if I wanted to.
 
-As Nancy, I want an game incentive for my physical activity.
+As Nancy, I want a game incentive for my physical activity.
