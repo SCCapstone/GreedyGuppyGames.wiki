@@ -32,3 +32,9 @@
 * I created a first draft of a persona for the project
 
 # 9/7/2020 - 9/13/2020
+## 9/8/2020
+* I searched for different assets on Reddit and on Unity Asset Store
+* Best themed towers found were [here](https://www.reddit.com/r/gameassets/comments/fu8jqs/ive_made_35_totally_free_lowpoly_turrets_you_can/).
+
+##9/10/2020
+* I made possible upgrade lists and what models can go with each upgrade [here](https://docs.google.com/document/d/11Ery8xhZyxy70DyWj33Oodf6GIn0CButQjHjjZM5gGo/edit)
