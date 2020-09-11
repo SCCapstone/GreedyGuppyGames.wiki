@@ -1,3 +1,8 @@
+# Week of 8/6/2020 - 9/12/2020:
+* Starting using Github with Unity
+* Created basic storyboard for design milestone
+* Starting look for portraits to use in dialogue
+
 # Week of 8/30/2020 - 9/5/2020:
 * Began watching tutorial videos on Unity 2D
 * Wrote persona "Henry Hobby"
