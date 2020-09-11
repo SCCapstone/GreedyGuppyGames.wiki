@@ -1,8 +1,8 @@
 ### Paul Powers
-* As Paul, I want a score at the end of the game to show how well I did.
+* As Paul, I want a score at the end of the game so that I can see how well I did.
 * As Paul, I want a way to quickly retry levels when my plan doesn’t work out so I can adapt quickly.
-* As Paul, I want a leaderboard to show others my high scores.
-* As Paul, I would like each level to have a par score to show I am proficient at the game.
+* As Paul, I want a leaderboard so I can show others my high scores.
+* As Paul, I want each level to have a par score to show I am proficient at the game.
 ### Mia Holt
 * As Mia, I want something that looks nice while maintaining a fluid “feel” to the game and is overall pleasing to look at.
 * As Mia, I want a game that is quick and doesn't require too much of my time so I’m not attached to my device.
