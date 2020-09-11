@@ -6,6 +6,7 @@ Reviewing unity tutorials on tower defense games [here](https://www.youtube.com/
 
 **Week of 8/30:** 
 Contributed my portion for the about us page. 
-Created a user persona and 3 stories after viewing the design process lecture. Continue watching tutorials of unity and finishing tower defense tutorial series.
+Created a user persona and 3 stories after viewing the design process lecture. Continue watching tutorials of unity and finishing the tower defense tutorial series.
 
 **Week of 9/6:**
+Working on the design of several different dynamic enemies as well as their role in the game. Blender tutorials on how to create 3d models and assets that can be used in our game. Continuing to familiarize with unity
