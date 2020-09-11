@@ -12,10 +12,10 @@ To get good at the game and find ways to achieve perfect victories.
 
 ### Stories:
 
-* As Paul, I want a score at the end of the game to show how well I did.
+* As Paul, I want a score at the end of the game so that I can see how well I did.
 
 * As Paul, I want a way to quickly retry levels when my plan doesn’t work out so I can adapt quickly.
 
-* As Paul, I want a leaderboard to show others my high scores. 
+* As Paul, I want a leaderboard so I can show others my high scores. 
 
-* As Paul, I would like each level to have a par score to show I am proficient at the game. 
+* As Paul, I want each level to have a par score to show I am proficient at the game. 
