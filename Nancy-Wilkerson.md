@@ -15,8 +15,8 @@ To get better at gaming so she can spend time playing games with her grandchildr
 
 ### Stories:
 
-As Nancy, I would be inclined to play a game that had a tutorial, that could show new players how to play.
+As Nancy I want a tutorial so that I can learn how to play.
 
-As Nancy, I want to be able to save my progress in a level and come back days later if I wanted to.
+As Nancy I want to save my progress in a level so that I can resume the level at a later time.
 
-As Nancy, I want a game incentive for my physical activity.
+As Nancy I want an incentive for my physical activity so that I stay active.
