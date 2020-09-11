@@ -14,7 +14,7 @@
 ### Nancy Wilkerson
 * As Nancy, I would be inclined to play a game that had a tutorial, that could show new players how to play.
 * As Nancy, I want to be able to save my progress in a level and come back days later if I wanted to.
-* As Nancy, I want an game incentive for my physical activity.
+* As Nancy, I want a game incentive for my physical activity.
 ### Adam Smith
 * As Adam, I want simplicity in a game so that I can have something to focus on when I watch some shows with my wife.
 * As Adam, I want a game that I can pause if needed so that I can deal with any issue that comes up with my kid.
