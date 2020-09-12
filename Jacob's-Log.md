@@ -11,4 +11,9 @@
 * Created a persona with three short stories.
 * Started search for game assets.
 # Week of 9/6/2020 - 9/12/2020
-...
+* Finished Unity 2D game tutorial.
+* Continued working on Unity 3D game tutorial.
+* Gathered assets for design milestone.
+# Week of 9/13/2020 - 9/19/2020
+* Began working on game project for personal repo.
+* ...
