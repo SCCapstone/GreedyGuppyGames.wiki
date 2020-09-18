@@ -8,4 +8,4 @@ I created 5 maps in Unity. The first is a blank slate to easily construct more c
 
 ### Sep 20, 2020:
 
-I continued to follow a unity tutorial. I created waypoints and enemies to follow them. I then created a few C# scripts to track the waypoints and have the enemies follow them to the end of the map's path. 
+I continued to follow a unity tutorial. I created waypoints and enemies to follow them. I then created a few C# scripts to track the waypoints and have the enemies follow them to the end of the map's path. Next, I created a virtual game master script who controls when and how many enemies spawn. Lastly, I created a basic countdown timer and added it to the UI to show the player when the next wave is going to spawn. 
