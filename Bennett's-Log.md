@@ -5,3 +5,7 @@ I added my picture and information to the About Us page, made a custom sidebar f
 ### Sep 13, 2020:
 
 I created 5 maps in Unity. The first is a blank slate to easily construct more complex maps on, second an easy mode/prop showcase map, third a "challenge mode" map that is very difficult, fourth a map that showcases the power of AoE tower design, and fifth a medium difficulty map that showcases the power of turrets with projectile penetration. 
+
+### Sep 20, 2020:
+
+I continued to follow a unity tutorial. I created waypoints and enemies to follow them. I then created scripts to track the waypoints and have the enemies follow them to the end of the map's path. 
