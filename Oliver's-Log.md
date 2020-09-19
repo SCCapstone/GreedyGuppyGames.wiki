@@ -45,4 +45,4 @@
 # 9/14/2020 - 9/20/2020
 ## 9/18/2020
 * I searched for different color pallets for towers and tested on towers using different configurations
-* I started work on the Balsamiq wireframe
+* I started work on the Balsamiq wireframe play area
