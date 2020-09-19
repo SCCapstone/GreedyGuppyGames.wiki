@@ -16,4 +16,8 @@
 * Gathered assets for design milestone.
 # Week of 9/13/2020 - 9/19/2020
 * Began working on game project for personal repo.
+* Finished mini game tutorial.
+* Worked on Balsamiq wireframe for design milestone.
+# Week of 9/20/2020 - 9/26/2020
+* Begin on Tower Defense tutorial project
 * ...
