@@ -46,3 +46,5 @@
 ## 9/18/2020
 * I searched for different color pallets for towers and tested on towers using different configurations
 * I started work on the Balsamiq wireframe play area
+## 9/20/2020
+* I made the pause screen on Balsamiq and fixed some incorrect links that were on buttons people duplicated on other pages
