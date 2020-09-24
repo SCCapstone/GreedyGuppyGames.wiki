@@ -1,3 +1,5 @@
+### Design
+
 Here are some ideas of what towers will look like along with the color scheme to go along with each upgrade
 ![Basic Tower Designs](https://user-images.githubusercontent.com/69769204/94101621-391ddb80-fdfe-11ea-8d8a-5380655e6e89.jpg)
 ![Cannon Tower Designs](https://user-images.githubusercontent.com/69769204/94101622-391ddb80-fdfe-11ea-8edd-60fd4a4acfe4.jpg)
