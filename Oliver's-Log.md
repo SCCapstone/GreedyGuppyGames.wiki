@@ -51,6 +51,10 @@
 # 9/21/2020 - 9/27/2020
 ## 9/21/2020
 * I added more to the play area wireframes in Balsamiq
-## 9/24/2020
+## 9/23/2020
 * I added the flame thrower to the tower list [here](https://docs.google.com/document/d/11Ery8xhZyxy70DyWj33Oodf6GIn0CButQjHjjZM5gGo/edit)
 * I made possible colors for each tower / upgrade to use in Unity 
+* I started work on the design wiki page by creating it and adding the tower design pictures
+## 9/24/2020
+* I added the tower design tables on the design wiki
+* I created the first part of the links in the wiki to the tower designs
