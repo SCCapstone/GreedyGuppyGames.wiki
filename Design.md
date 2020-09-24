@@ -7,22 +7,111 @@ Below are the seven tower types we are planning on implementing with images and 
 ### Basic Tower Design
 ![Basic Tower Designs](https://user-images.githubusercontent.com/69769204/94101621-391ddb80-fdfe-11ea-8d8a-5380655e6e89.jpg)
 
-
+| Trait 	| Description 	|  	|
+|-	|-	|-	|
+| Base Model 	| Gun 	|  	|
+| Bullet Type 	| Single Bullet 	|  	|
+| Fire Rate 	| Medium 	|  	|
+| Projectile Speed 	| Medium 	|  	|
+| Cost 	| Low 	|  	|
+| Upgrades 	| Tier 1 	| Tier 2 	|
+| Upgrade Model 	| Gun 3 	| Gun 2 	|
+| Upgrade 1 	| More Damage 	| Faster Fire Rate 	|
+| Upgrade 2 	| More Pierce 	| More Range 	|
+| Upgrade 3 	| More Pierce 	| Faster Fire Rate / Projectile Speed 	|
 
 ### Cannon Tower Design
 ![Cannon Tower Designs](https://user-images.githubusercontent.com/69769204/94101622-391ddb80-fdfe-11ea-8edd-60fd4a4acfe4.jpg)
 
+| Trait | Description 	|  	|
+|-	|-	|-	|
+| Base Model 	| Cannon 1 	|  	|
+| Bullet Type 	| Rockets 	|  	|
+| Fire Rate 	| Low 	|  	|
+| Projectile Speed 	| Low 	|  	|
+| Cost 	| Medium 	|  	|
+| Upgrades 	| Tier 1 	| Tier 2 	|
+| Upgrade Model 	| Cannon 2 	| Cannon 3 	|
+| Upgrade 1 	| Bigger Bombs 	| More Range 	|
+| Upgrade 2 	| More Damage 	| Faster Fire Rate / Projectile Speed 	|
+| Upgrade 3 	| Frag Bomb 	| Tracking 	|
+
 ### Electric Tower Design
 ![Electric Tower Designs](https://user-images.githubusercontent.com/69769204/94101624-39b67200-fdfe-11ea-97bd-d583234a7344.jpg)
+
+| Trait 	| Description 	|  	|
+|-	|-	|-	|
+| Base Model 	| Teleporter 1 	|  	|
+| Bullet Type 	| AOE 	|  	|
+| Fire Rate 	| Medium 	|  	|
+| Projectile Speed 	| Instant 	|  	|
+| Cost 	| Low 	|  	|
+| Upgrades 	| Tier 1 	| Tier 2 	|
+| Upgrade Model 	| Teleporter 3 	| Teleporter 2 	|
+| Upgrade 1 	| More Damage 	| Bigger Range 	|
+| Upgrade 2 	| DoT Damage 	| Slow 	|
+| Upgrade 3 	| Arc Damage 	| Constant Slow 	|
 
 ### Flame Thrower Tower Design
 ![Flame Thrower Tower Designs](https://user-images.githubusercontent.com/69769204/94101625-3a4f0880-fdfe-11ea-9c74-c8fdacef48cf.jpg)
 
+| Trait 	| Description 	|  	|
+|-	|-	|-	|
+| Base Model 	| Gear Cannon 1 	|  	|
+| Bullet Type 	| Flames 	|  	|
+| Fire Rate 	| Constant 	|  	|
+| Projectile Speed 	| Medium 	|  	|
+| Cost 	| High 	|  	|
+| Upgrades 	| Tier 1 	| Tier 2 	|
+| Upgrade Model 	| Gear Cannon 2 	| Cannon 5 	|
+| Upgrade 1 	| More Flames 	| Acid Shooter 	|
+| Upgrade 2 	| Fire can spread to others 	| More Damage 	|
+| Upgrade 3 	| Much longer Range 	| Acid left on ground on kills 	|
+
 ### Laser Tower Deign
 ![Laser Tower Designs](https://user-images.githubusercontent.com/69769204/94101626-3a4f0880-fdfe-11ea-913c-fdfbb2c3285a.jpg)
+
+| Trait 	| Description 	|  	|
+|-	|-	|-	|
+| Base Model 	| Laser 1 	|  	|
+| Bullet Type 	| Laser 	|  	|
+| Fire Rate 	| High 	|  	|
+| Projectile Speed 	| High 	|  	|
+| Cost 	| High 	|  	|
+| Upgrades 	| Tier 1 	| Tier 2 	|
+| Upgrade Model 	| Laser 3 	| Laser 2 	|
+| Upgrade 1 	| 2 Laser 	| Bigger Laser 	|
+| Upgrade 2 	| Faster Fire Rate 	| Stronger Laser 	|
+| Upgrade 3 	| Constant Laser 	| Longer Laser 	|
 
 ### Machine Gun Tower Design
 ![Machine Gun Tower Designs](https://user-images.githubusercontent.com/69769204/94101627-3ae79f00-fdfe-11ea-997b-d2f37042ff13.jpg)
 
+| Trait 	| Description 	|  	|
+|-	|-	|-	|
+| Base Model 	| Gun 5 	|  	|
+| Bullet Type 	| Single Shot 	|  	|
+| Fire Rate 	| High 	|  	|
+| Projectile Speed 	| Medium 	|  	|
+| Cost 	| Medium 	|  	|
+| Upgrades 	| Tier 1 	| Tier 2 	|
+| Upgrade Model 	| Gun 8 	| Gun 9 	|
+| Upgrade 1 	| 2x Fire Rate 	| 4x Fire Rate 	|
+| Upgrade 2 	| Better Aim 	| More Pierce 	|
+| Upgrade 3 	| More Damage 	| Faster Fire Rate 	|
+
 ### Support Tower Design
 ![Support Tower Designs](https://user-images.githubusercontent.com/69769204/94101628-3ae79f00-fdfe-11ea-8316-5a2bfc71e4cf.jpg)
+
+| Trait 	| Description 	|  	|
+|-	|-	|-	|
+| Base Model 	| Gun 5 	|  	|
+| Bullet Type 	| Single Shot 	|  	|
+| Fire Rate 	| High 	|  	|
+| Projectile Speed 	| Medium 	|  	|
+| Cost 	| Medium 	|  	|
+| Upgrades 	| Tier 1 	| Tier 2 	|
+| Upgrade Model 	| Gun 8 	| Gun 9 	|
+| Upgrade 1 	| 2x Fire Rate 	| 4x Fire Rate 	|
+| Upgrade 2 	| Better Aim 	| More Pierce 	|
+| Upgrade 3 	| More Damage 	| Faster Fire Rate 	|
