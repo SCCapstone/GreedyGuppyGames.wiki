@@ -1,5 +1,7 @@
 # Design
-
+[Tower Design](##Tower-Design)  
+[Basic Tower Design](###Basic-Tower-Design)  
+[Cannon Tower Design](###Cannon-Tower-Design)
 
 ## Tower Design
 Below are the seven tower types we are planning on implementing with images and descriptions of upgrades included. The towers came from [u/QuaterniusDev](https://www.reddit.com/user/QuaterniusDev/) on Reddit and his website can be found [here](http://quaternius.com/). The original files for the towers can be found [here](https://drive.google.com/drive/folders/1HenXNzxU2HJMDOGQj9LKRHk9eHrBgoya).
