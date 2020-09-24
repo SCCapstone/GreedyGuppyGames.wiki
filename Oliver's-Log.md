@@ -48,3 +48,9 @@
 * I started work on the Balsamiq wireframe play area
 ## 9/20/2020
 * I made the pause screen on Balsamiq and fixed some incorrect links that were on buttons people duplicated on other pages
+# 9/21/2020 - 9/27/2020
+## 9/21/2020
+* I added more to the play area wireframes in Balsamiq
+## 9/24/2020
+* I added the flame thrower to the tower list [here](https://docs.google.com/document/d/11Ery8xhZyxy70DyWj33Oodf6GIn0CButQjHjjZM5gGo/edit)
+* I made possible colors for each tower / upgrade to use in Unity 
