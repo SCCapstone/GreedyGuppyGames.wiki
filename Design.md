@@ -75,7 +75,7 @@ Below are the seven tower types we are planning on implementing with images and 
 | Upgrade 2 	| Fire can spread to others 	| More Damage 	|
 | Upgrade 3 	| Much longer Range 	| Acid left on ground on kills 	|
 
-### Laser Tower Deign
+### Laser Tower Design
 ![Laser Tower Designs](https://user-images.githubusercontent.com/69769204/94101626-3a4f0880-fdfe-11ea-913c-fdfbb2c3285a.jpg)
 
 | Trait 	| Description 	|  	|
