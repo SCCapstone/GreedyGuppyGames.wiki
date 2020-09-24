@@ -1,7 +1,12 @@
 # Design
-[Tower Design](##Tower-Design)  
-[Basic Tower Design](###Basic-Tower-Design)  
-[Cannon Tower Design](###Cannon-Tower-Design)
+1. [Tower Design](#Tower-Design)  
+1.1 [Basic Tower Design](#Basic-Tower-Design)  
+1.2 [Cannon Tower Design](#Cannon-Tower-Design)  
+1.3 [Electric Tower Design](#Electric-Tower-Design)  
+1.4 [Flame Thrower Tower Design](#Flame-Thrower-Tower-Design)  
+1.5 [Laser Tower Design](#Laser-Tower-Design)  
+1.6 [Machine Gun Tower Design](#Machine-Gun-Tower-Design)  
+1.7 [Support Tower Design](#Support-Tower-Design)  
 
 ## Tower Design
 Below are the seven tower types we are planning on implementing with images and descriptions of upgrades included. The towers came from [u/QuaterniusDev](https://www.reddit.com/user/QuaterniusDev/) on Reddit and his website can be found [here](http://quaternius.com/). The original files for the towers can be found [here](https://drive.google.com/drive/folders/1HenXNzxU2HJMDOGQj9LKRHk9eHrBgoya).
