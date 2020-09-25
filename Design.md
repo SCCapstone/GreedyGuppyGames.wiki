@@ -190,31 +190,37 @@ These are background images for menus and levels.
 ### Level 1  
 ![2](https://user-images.githubusercontent.com/69769204/94309975-e7cd3380-ff46-11ea-93f6-7e0ab937c770.png)  
 ### Play Area  
+
+Play button starts the round and changes to fast forward when round starts and then back at the end of the round  
+Tower buttons will select the tower  
+Settings button is the pause/settings menu in game  
+You can also hit esc to bring up the pause / settings menu  
+Round displays the current round  
+The heart is life total left  
+The dollars is total money   
+The towers are all clickable at the bottom if you have money to buy them  
+If you can buy a tower you have the ability to place them on the map in an available location (shown as the highlighted blue box in the center  of the wireframe)  
+The images of towers will be an image of the specific tower but it will not have a background once we set it up in the game  
+
 ![3](https://user-images.githubusercontent.com/69769204/94309984-e8fe6080-ff46-11ea-8baf-f41e3fe6ffba.png)  
 ### Play Area tower selected on left  
+
+When a tower is selected that has been placed on the map it brings up the upgrade menu  
+If an upgrade is buyable it will show as white  
+If an upgrade is not buyable it will be greyed out  
+The sell button will show how much the tower can be sold for  
+You can exit this menu by hitting the x or clicking off the window that comes up  
+
 ![4](https://user-images.githubusercontent.com/69769204/94309980-e8fe6080-ff46-11ea-80eb-d5488be8840c.png)  
 ### Play Area tower selected on right  
 
-Play button starts the round and changes to fast forward when round starts and then back at the end of the round
 
-Tower buttons will select the tower 
-
-Settings button is the pause/settings menu in game
-
-You can also hit esc to bring up the pause / settings menu
-
-Round displays the current round
-
-The heart is life total left
-
-The dollars is total money 
-
-The towers are all clickable at the bottom if you have money to buy them
-
-If you can buy a tower you have the ability to place them on the map in an available location (shown as the highlighted blue box in the center  of the wireframe)
 
 ![5](https://user-images.githubusercontent.com/69769204/94309982-e8fe6080-ff46-11ea-8965-87a6ad7ed193.png)  
 ### Pause Screen  
+
+The images of towers will be an image of the specific tower but it will not have a background once we set it up in the game.
+
 ![6](https://user-images.githubusercontent.com/69769204/94309977-e865ca00-ff46-11ea-99eb-d4eaed971a9c.png)  
 ### Scene Example
 Dialogue would happen at the beginning and/or end of a level, most UI elements would be removed with a image representing the speaker on the bottom left and a dialogue box with their name and what they are saying across the bottom of the screen next to them.
