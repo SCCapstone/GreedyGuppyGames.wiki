@@ -189,7 +189,7 @@ These are background images for menus and levels.
 ### Pause Screen  
 ![6](https://user-images.githubusercontent.com/69769204/94309977-e865ca00-ff46-11ea-99eb-d4eaed971a9c.png)  
 ### Scene Example  
-![7](https://user-images.githubusercontent.com/69769204/94309985-e996f700-ff46-11ea-81e0-ff94038b099b.png)  
+![7](https://user-images.githubusercontent.com/47677672/94314529-a93b7700-ff4e-11ea-8503-2f0ef32428eb.png)  
 ### Achievements  
 ![8](https://user-images.githubusercontent.com/47677672/94313847-75ac1d00-ff4d-11ea-9ff4-0c0dad78dab7.png)  
 ### Settings  
