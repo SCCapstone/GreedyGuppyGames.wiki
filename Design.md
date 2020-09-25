@@ -188,9 +188,11 @@ These are background images for menus and levels.
 ![5](https://user-images.githubusercontent.com/69769204/94309982-e8fe6080-ff46-11ea-8965-87a6ad7ed193.png)  
 ### Pause Screen  
 ![6](https://user-images.githubusercontent.com/69769204/94309977-e865ca00-ff46-11ea-99eb-d4eaed971a9c.png)  
-### Scene Example  
+### Scene Example
+Dialogue would happen at the beginning and/or end of a level, most UI elements would be removed with a image representing the speaker on the bottom left and a dialogue box with their name and what they are saying across the bottom of the screen next to them. 
 ![7](https://user-images.githubusercontent.com/47677672/94314529-a93b7700-ff4e-11ea-8503-2f0ef32428eb.png)  
-### Achievements  
+### Achievements
+Achievements would be hover over to show requirements and Icons would be grayed out when not achieved and brightened up when achieved.   
 ![8](https://user-images.githubusercontent.com/47677672/94313847-75ac1d00-ff4d-11ea-9ff4-0c0dad78dab7.png)  
 ### Settings  
 ![9](https://user-images.githubusercontent.com/69769204/94309988-e996f700-ff46-11ea-8e76-565e5a1d3c14.png)
