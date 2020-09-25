@@ -185,6 +185,25 @@ These are background images for menus and levels.
 ### Play Area tower selected on left  
 ![4](https://user-images.githubusercontent.com/69769204/94309980-e8fe6080-ff46-11ea-80eb-d5488be8840c.png)  
 ### Play Area tower selected on right  
+
+Play button starts the round and changes to fast forward when round starts and then back at the end of the round
+
+Tower buttons will select the tower 
+
+Settings button is the pause/settings menu in game
+
+You can also hit esc to bring up the pause / settings menu
+
+Round displays the current round
+
+The heart is life total left
+
+The dollars is total money 
+
+The towers are all clickable at the bottom if you have money to buy them
+
+If you can buy a tower you have the ability to place them on the map in an available location (shown as the highlighted blue box in the center  of the wireframe)
+
 ![5](https://user-images.githubusercontent.com/69769204/94309982-e8fe6080-ff46-11ea-8965-87a6ad7ed193.png)  
 ### Pause Screen  
 ![6](https://user-images.githubusercontent.com/69769204/94309977-e865ca00-ff46-11ea-99eb-d4eaed971a9c.png)  
