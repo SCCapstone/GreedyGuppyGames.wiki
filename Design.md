@@ -252,6 +252,7 @@ Achievements would be hover over to show requirements and Icons would be grayed 
 ![8](https://user-images.githubusercontent.com/47677672/94313847-75ac1d00-ff4d-11ea-9ff4-0c0dad78dab7.png)  
 ### Settings  
 ![9](https://user-images.githubusercontent.com/69769204/94309988-e996f700-ff46-11ea-8e76-565e5a1d3c14.png)
+Here players can control the volume of the game and music as well as delete their save file if they want to start the game from the beginning again. 
 
 ## Color Scheme
 Some color palettes used for the tower design are [here](https://colorswall.com/palette/19301/) and [here](https://colorswall.com/palette/26791/).
