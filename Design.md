@@ -8,6 +8,11 @@
 1.6 [Machine Gun Tower Design](#Machine-Gun-Tower-Design)  
 1.7 [Support Tower Design](#Support-Tower-Design)  
 2. [Enemy Design](#Enemy-Design)  
+2.1 [Grub and Mama](#Grub-and-Mama)  
+2.2 [Scorpion](#Scorpion)  
+2.3 [Beetle](#Beetle)  
+2.4 [Drone](#Drone)  
+2.5 [Carrier](#Carrier)  
 3. [Scenery](#Props-and-Scenery)  
 3.1 [Props](#Props)  
 3.2 [Walls and Play Tiles](#Walls-and-Play-Tiles)  
@@ -152,7 +157,7 @@ Below are the designs for the enemies that we are planning on implementing. The 
 ### Scorpion
 ![](https://user-images.githubusercontent.com/61849718/94310328-793ca580-ff47-11ea-97c9-085d43c1c5af.png)
 
-### Beatle
+### Beetle
 ![](https://user-images.githubusercontent.com/61849718/94310331-7b066900-ff47-11ea-9114-60497faff167.png)
 
 ### Drone
