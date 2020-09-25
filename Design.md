@@ -259,7 +259,7 @@ Here players can control the volume of the game and music as well as delete thei
 ![9](https://user-images.githubusercontent.com/69769204/94309988-e996f700-ff46-11ea-8e76-565e5a1d3c14.png)
 
 ## Color Scheme
-### Humans
+### Human
 This is the human color scheme. These are the structures that the player uses and give off an "allied" feel.
 
 ![1](https://user-images.githubusercontent.com/27519133/94320216-6da6aa00-ff5a-11ea-86e0-b32aa4852c9d.png)
