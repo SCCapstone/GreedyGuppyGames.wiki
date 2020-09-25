@@ -153,6 +153,7 @@ Below are the designs for the enemies that we are planning on implementing. The 
 
 ### Grubs and Mamas
 ![Enemy Design](https://user-images.githubusercontent.com/61849718/94310323-780b7880-ff47-11ea-8e44-1e20a3eafea7.png)
+
 Grubs are your standard early game "grunt" unit. They die fast and offer little cash when killed individually. They exist to allow players to build up early cash to then branch out in their tower configuration. Mamas on the other hand are fairly healthy and explode into a bunch of Grubs when killed. Their purpose is to give their babies a fighting chance of making it to the end.
 
 ### Scorps
@@ -162,14 +163,17 @@ Scorps are the veteran basic units of the alien army. Scorps are moderately fast
 
 ### Beetles
 ![](https://user-images.githubusercontent.com/61849718/94310331-7b066900-ff47-11ea-9114-60497faff167.png)
+
 Beetles are the mechanized infantry of the alien army. They are slow-moving but can take a beating and keep moving forward. These units are similar to the Mamas in that they support their allied aliens but focus on keeping them alive as opposed to spawning new ones. Due to their beefy nature, they provide a nice chunk of cash when killed.
 
 ### Drones
 ![](https://user-images.githubusercontent.com/61849718/94310335-7c379600-ff47-11ea-86f7-c7ab584a1ed1.png)
+
 Drones are the scout units for the aliens. They move lighting quick but are destroyed with minimal effort. This means that they give very little cash upon death but can take advantage of something like a Beetle drawing the heat and sprinting to the finish. These encourage players to have multiple lines of defense.
 
 ### Carriers
 ![](https://user-images.githubusercontent.com/61849718/94310341-7d68c300-ff47-11ea-8160-1ef5a65bc056.png)
+
 Carriers are the primary dropship of the alien fleet. They come in low and slow and can take a beating. When they are finally brought down they surprise their enemies with a gang of Scorps. Think of these units as super Mamas who can not only take more hits before going down but also spawn beefier offspring. They provide a high amount of cash upon death and usually only show up at the end of levels.
 
 ## Props and Scenery
