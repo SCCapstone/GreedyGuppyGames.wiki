@@ -135,8 +135,8 @@ Below are the designs for the enemies that we are planning on implementing. The 
 
 ### Props
 Here are some props that spice up the look of the levels.
-![Props](https://cdn.discordapp.com/attachments/745811472273375245/759127673007112252/unknown.png)
+![Props](https://user-images.githubusercontent.com/27519133/94307845-82c40e80-ff43-11ea-828e-131c6a331328.png)
 
 ### Walls and Play Tiles
 These walls and tiles are used to both make the levels look good and to place towers on.
-![Walls and Play Tiles](https://cdn.discordapp.com/attachments/745811472273375245/759127710915756093/unknown.png)
+![Walls and Play Tiles](https://user-images.githubusercontent.com/27519133/94307836-7d66c400-ff43-11ea-9e11-c6225073a8fa.png)
