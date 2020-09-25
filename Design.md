@@ -133,6 +133,9 @@ Below are the designs for the enemies that we are planning on implementing. The 
 
 ![Enemy Design](https://user-images.githubusercontent.com/61849718/93927349-bb1ae100-fce6-11ea-8fef-72460711afae.png)
 
+##Props-and-Scenery
+These assets are used in the construction of the maps and playspaces.
+
 ### Props
 Here are some props that spice up the look of the levels.
 ![Props](https://user-images.githubusercontent.com/27519133/94307845-82c40e80-ff43-11ea-828e-131c6a331328.png)
