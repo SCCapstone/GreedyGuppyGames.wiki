@@ -5,7 +5,7 @@
 * [About Us](https://github.com/SCCapstone/GreedyGuppyGames/wiki/About-Us)
 * [Project Description](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Project-Description)
 * [Team Organization](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Team-Organization)
-* [Milestones](https://github.com/SCCapstone/GreedyGuppyGames/milestones)
+* [Milestones](https://github.com/SCCapstone/GreedyGuppyGames/milestones?direction=asc&sort=due_date&state=open)
 * [Design](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design)
 ### Logs
 * [Bennett's Log](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Bennett's-Log)
