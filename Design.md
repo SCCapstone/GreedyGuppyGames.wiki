@@ -11,6 +11,7 @@
 3. [Scenery](#Props-and-Scenery)  
 3.1 [Props](#Props)  
 3.2 [Walls and Play Tiles](#Walls-and-Play-Tiles)  
+3.3 [Skyboxes](#Skyboxes)
 
 
 ## Tower Design
@@ -143,3 +144,13 @@ Here are some props that spice up the look of the levels.
 ### Walls and Play Tiles
 These walls and tiles are used to both make the levels look good and to place towers on.
 ![Walls and Play Tiles](https://user-images.githubusercontent.com/27519133/94307836-7d66c400-ff43-11ea-9e11-c6225073a8fa.png)
+
+### Skyboxes
+These are background images for menus and levels.
+
+![1](https://user-images.githubusercontent.com/27519133/94308115-07169180-ff44-11ea-80b6-92aa76432a24.png)
+![2](https://user-images.githubusercontent.com/27519133/94308556-b05d8780-ff44-11ea-94f8-69455fa2734f.png
+![3](https://user-images.githubusercontent.com/27519133/94308559-b0f61e00-ff44-11ea-839f-4c035fee4d0d.png)
+![4](https://user-images.githubusercontent.com/27519133/94308563-b18eb480-ff44-11ea-9f38-f355abe26393.png)
+![5](https://user-images.githubusercontent.com/27519133/94308566-b18eb480-ff44-11ea-8e6a-51a65518ecc0.png)
+![6](https://user-images.githubusercontent.com/27519133/94308568-b2274b00-ff44-11ea-91d3-8d4e1c85e889.png)
