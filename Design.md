@@ -194,6 +194,7 @@ Dialogue would happen at the beginning and/or end of a level, most UI elements w
 ![7](https://user-images.githubusercontent.com/47677672/94314529-a93b7700-ff4e-11ea-8503-2f0ef32428eb.png)  
 ### Achievements
 Achievements would be hover over to show requirements and Icons would be grayed out when not achieved and brightened up when achieved.   
+
 ![8](https://user-images.githubusercontent.com/47677672/94313847-75ac1d00-ff4d-11ea-9ff4-0c0dad78dab7.png)  
 ### Settings  
 ![9](https://user-images.githubusercontent.com/69769204/94309988-e996f700-ff46-11ea-8e76-565e5a1d3c14.png)
