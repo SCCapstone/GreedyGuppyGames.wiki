@@ -191,7 +191,7 @@ These are background images for menus and levels.
 ### Scene Example  
 ![7](https://user-images.githubusercontent.com/69769204/94309985-e996f700-ff46-11ea-81e0-ff94038b099b.png)  
 ### Achievements  
-![8](https://user-images.githubusercontent.com/69769204/94309972-e7cd3380-ff46-11ea-9e0d-0b499bb68d5b.png)  
+![8](https://user-images.githubusercontent.com/47677672/94313847-75ac1d00-ff4d-11ea-9ff4-0c0dad78dab7.png)  
 ### Settings  
 ![9](https://user-images.githubusercontent.com/69769204/94309988-e996f700-ff46-11ea-8e76-565e5a1d3c14.png)
 
