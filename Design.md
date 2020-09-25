@@ -13,7 +13,7 @@
 2.3 [Beetles](#Beetles)  
 2.4 [Drones](#Drones)  
 2.5 [Carriers](#Carriers)  
-2.6 [Wave Design][#Wave-Design]
+2.6 [Wave Design][#Wave-Design]  
 3. [Scenery](#Props-and-Scenery)  
 3.1 [Props](#Props)  
 3.2 [Walls and Play Tiles](#Walls-and-Play-Tiles)  
