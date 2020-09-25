@@ -23,6 +23,7 @@
 4.8 [Scene Example](#Scene-Example)  
 4.9 [Achievements](#Achievements)  
 4.10 [Settings](#Settings)
+5. [Color Scheme](#Color-Scheme)
 
 
 
@@ -193,3 +194,6 @@ These are background images for menus and levels.
 ![8](https://user-images.githubusercontent.com/69769204/94309972-e7cd3380-ff46-11ea-9e0d-0b499bb68d5b.png)  
 ### Settings  
 ![9](https://user-images.githubusercontent.com/69769204/94309988-e996f700-ff46-11ea-8e76-565e5a1d3c14.png)
+
+## Color Scheme
+Some color palettes used for the tower design are [here](https://colorswall.com/palette/19301/) and [here](https://colorswall.com/palette/26791/).
