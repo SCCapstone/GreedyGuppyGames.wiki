@@ -8,6 +8,10 @@
 1.6 [Machine Gun Tower Design](#Machine-Gun-Tower-Design)  
 1.7 [Support Tower Design](#Support-Tower-Design)  
 
+## Enemy Design
+![Enemy Design](https://user-images.githubusercontent.com/61849718/93927349-bb1ae100-fce6-11ea-8fef-72460711afae.png)
+
+
 ## Tower Design
 Below are the seven tower types we are planning on implementing with images and descriptions of upgrades included. The tower models came from [u/QuaterniusDev](https://www.reddit.com/user/QuaterniusDev/) on Reddit and his website can be found [here](http://quaternius.com/). The original files for the towers can be found [here](https://drive.google.com/drive/folders/1HenXNzxU2HJMDOGQj9LKRHk9eHrBgoya).
 
