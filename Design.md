@@ -129,7 +129,7 @@ Below are the seven tower types we are planning on implementing with images and 
 | Upgrade 3 	| More Damage 	| Faster Fire Rate 	|
 
 ### Enemy Design
-Below are the designs for the enemies that we are planning on implementing.
+Below are the designs for the enemies that we are planning on implementing. The enemies are from [Meshtint Studio](https://assetstore.unity.com/publishers/3867) and from [Autarca](https://assetstore.unity.com/publishers/34336). The links to the packs we used specifically are [here](https://assetstore.unity.com/packages/3d/characters/creatures/polygonal-alien-magantis-120098), [here](https://assetstore.unity.com/packages/3d/characters/creatures/polygonal-alien-horror-120690), [here](https://assetstore.unity.com/packages/3d/characters/creatures/meshtint-free-polygonal-metalon-151383), and [here](https://assetstore.unity.com/packages/3d/vehicles/space/alien-ships-pack-131137).
 
 ![Enemy Design](https://user-images.githubusercontent.com/61849718/93927349-bb1ae100-fce6-11ea-8fef-72460711afae.png)
 
