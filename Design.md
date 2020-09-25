@@ -157,6 +157,7 @@ Grubs are your standard early game "grunt" unit. They die fast and offer little 
 
 ### Scorps
 ![](https://user-images.githubusercontent.com/61849718/94310328-793ca580-ff47-11ea-97c9-085d43c1c5af.png)
+
 Scorps are the veteran basic units of the alien army. Scorps are moderately fast and are protected by their rough exoskeleton. They replace Grubs as the "grunt" unit in later levels and, as such, provide a low but steady source of cash. They also have more health than Grubs so poorly though out tower configs may face issues when encountering many Scorps.
 
 ### Beetles
