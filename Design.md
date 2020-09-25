@@ -30,6 +30,9 @@
 4.9 [Achievements](#Achievements)  
 4.10 [Settings](#Settings)
 5. [Color Scheme](#Color-Scheme)
+5.1 [Human](#Human)
+5.2 [Alien](#Alien)
+5.3 [Menu](#Menu)
 
 
 
@@ -256,11 +259,17 @@ Here players can control the volume of the game and music as well as delete thei
 ![9](https://user-images.githubusercontent.com/69769204/94309988-e996f700-ff46-11ea-8e76-565e5a1d3c14.png)
 
 ## Color Scheme
+### Humans
 This is the human color scheme. These are the structures that the player uses and give off an "allied" feel.
+
 ![1](https://user-images.githubusercontent.com/27519133/94320216-6da6aa00-ff5a-11ea-86e0-b32aa4852c9d.png)
 
+### Alien
 This is the alien color scheme. These are enemy units that attempt to destroy the player's base and are designed to be not only "antagonistic" feeling but also otherworldly.
+
 ![2](https://user-images.githubusercontent.com/27519133/94320219-6da6aa00-ff5a-11ea-98b3-088254bc5a15.png)
 
+### Menu
 This is the color scheme for all extraneous menus. This pallet is used to show that buttons are important or when an upgrade is available.
+
 ![3](https://user-images.githubusercontent.com/27519133/94320220-6da6aa00-ff5a-11ea-8c00-e1e6d24372fa.png)
