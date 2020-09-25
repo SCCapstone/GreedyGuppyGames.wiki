@@ -13,6 +13,7 @@
 2.3 [Beetles](#Beetles)  
 2.4 [Drones](#Drones)  
 2.5 [Carriers](#Carriers)  
+2.6 [Wave Design][#Wave-Design]
 3. [Scenery](#Props-and-Scenery)  
 3.1 [Props](#Props)  
 3.2 [Walls and Play Tiles](#Walls-and-Play-Tiles)  
@@ -175,6 +176,10 @@ Drones are the scout units for the aliens. They move lighting quick but are dest
 ![](https://user-images.githubusercontent.com/61849718/94310341-7d68c300-ff47-11ea-8160-1ef5a65bc056.png)
 
 Carriers are the primary dropship of the alien fleet. They come in low and slow and can take a beating. When they are finally brought down they surprise their enemies with a gang of Scorps. Think of these units as super Mamas who can not only take more hits before going down but also spawn beefier offspring. They provide a high amount of cash upon death and usually only show up at the end of levels.
+
+### Wave Design
+
+Each level will have waves of increasing difficulty. Early waves will start levels off with easy to destroy enemies that provide players with enough cash to upgrade/build towers in different configurations, these are mostly Drones and Grubs with the occasional Scorp. Medium levels will continue to provide players with cash but also act as difficulty gates that pose a legitimate challenge, this is where the Mama units start to become the primary source of Grub while Scorps replace Grubs as the most common unit. Beatles also show up here to act as tanks for the other units. Finally, the last few waves test the quality of a player's given tower configuration. At this stage, Carriers start to show up and drop Scorps when they are destroyed. This is where poorly thought out configurations fail and where intelligently designed ones can rack up points.
 
 ## Props and Scenery
 These assets are used in the construction of the maps and playspaces.
