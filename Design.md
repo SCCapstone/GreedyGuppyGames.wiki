@@ -149,7 +149,7 @@ These walls and tiles are used to both make the levels look good and to place to
 These are background images for menus and levels.
 
 ![1](https://user-images.githubusercontent.com/27519133/94308115-07169180-ff44-11ea-80b6-92aa76432a24.png)
-![2](https://user-images.githubusercontent.com/27519133/94308556-b05d8780-ff44-11ea-94f8-69455fa2734f.png
+![2](https://user-images.githubusercontent.com/27519133/94308556-b05d8780-ff44-11ea-94f8-69455fa2734f.png)
 ![3](https://user-images.githubusercontent.com/27519133/94308559-b0f61e00-ff44-11ea-839f-4c035fee4d0d.png)
 ![4](https://user-images.githubusercontent.com/27519133/94308563-b18eb480-ff44-11ea-9f38-f355abe26393.png)
 ![5](https://user-images.githubusercontent.com/27519133/94308566-b18eb480-ff44-11ea-8e6a-51a65518ecc0.png)
