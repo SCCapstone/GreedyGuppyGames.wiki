@@ -7,9 +7,7 @@
 1.5 [Laser Tower Design](#Laser-Tower-Design)  
 1.6 [Machine Gun Tower Design](#Machine-Gun-Tower-Design)  
 1.7 [Support Tower Design](#Support-Tower-Design)  
-
-## Enemy Design
-![Enemy Design](https://user-images.githubusercontent.com/61849718/93927349-bb1ae100-fce6-11ea-8fef-72460711afae.png)
+2. [Enemy Design](#Enemy-Design)
 
 
 ## Tower Design
@@ -126,3 +124,6 @@ Below are the seven tower types we are planning on implementing with images and 
 | Upgrade 1 	| 2x Fire Rate 	| 4x Fire Rate 	|
 | Upgrade 2 	| Better Aim 	| More Pierce 	|
 | Upgrade 3 	| More Damage 	| Faster Fire Rate 	|
+
+## Enemy Design
+![Enemy Design](https://user-images.githubusercontent.com/61849718/93927349-bb1ae100-fce6-11ea-8fef-72460711afae.png)
