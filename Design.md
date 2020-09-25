@@ -8,9 +8,9 @@
 1.6 [Machine Gun Tower Design](#Machine-Gun-Tower-Design)  
 1.7 [Support Tower Design](#Support-Tower-Design)  
 2. [Enemy Design](#Enemy-Design)  
-3. [Scenery](#Props and Scenery)
-3.1 [Props](#Props)
-3.2 [Walls and Play Tiles](#Walls and Play Tiles)
+3. [Scenery](#Props and Scenery)  
+3.1 [Props](#Props)  
+3.2 [Walls and Play Tiles](#Walls and Play Tiles)  
 
 
 ## Tower Design
