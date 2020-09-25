@@ -29,10 +29,10 @@
 4.8 [Scene Example](#Scene-Example)  
 4.9 [Achievements](#Achievements)  
 4.10 [Settings](#Settings)
-5. [Color Scheme](#Color-Scheme)
-5.1 [Human](#Human)
-5.2 [Alien](#Alien)
-5.3 [Menu](#Menu)
+5. [Color Scheme](#Color-Scheme)  
+5.1 [Human](#Human)  
+5.2 [Alien](#Alien)  
+5.3 [Menu](#Menu)  
 
 
 
