@@ -145,7 +145,11 @@ Below are the seven tower types we are planning on implementing with images and 
 ### Enemy Design
 Below are the designs for the enemies that we are planning on implementing. The enemies are from [Meshtint Studio](https://assetstore.unity.com/publishers/3867) and from [Autarca](https://assetstore.unity.com/publishers/34336). The links to the packs we used specifically are [here](https://assetstore.unity.com/packages/3d/characters/creatures/polygonal-alien-magantis-120098), [here](https://assetstore.unity.com/packages/3d/characters/creatures/polygonal-alien-horror-120690), [here](https://assetstore.unity.com/packages/3d/characters/creatures/meshtint-free-polygonal-metalon-151383), and [here](https://assetstore.unity.com/packages/3d/vehicles/space/alien-ships-pack-131137).
 
-![Enemy Design](https://user-images.githubusercontent.com/61849718/93927349-bb1ae100-fce6-11ea-8fef-72460711afae.png)
+![Enemy Design](https://user-images.githubusercontent.com/61849718/94310323-780b7880-ff47-11ea-8e44-1e20a3eafea7.png)
+(https://user-images.githubusercontent.com/61849718/94310328-793ca580-ff47-11ea-97c9-085d43c1c5af.png)
+(https://user-images.githubusercontent.com/61849718/94310331-7b066900-ff47-11ea-9114-60497faff167.png)
+(https://user-images.githubusercontent.com/61849718/94310335-7c379600-ff47-11ea-86f7-c7ab584a1ed1.png)
+(https://user-images.githubusercontent.com/61849718/94310341-7d68c300-ff47-11ea-8160-1ef5a65bc056.png)
 
 ## Props and Scenery
 These assets are used in the construction of the maps and playspaces.
