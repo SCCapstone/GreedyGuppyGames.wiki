@@ -9,7 +9,7 @@
 1.7 [Support Tower Design](#Support-Tower-Design)  
 2. [Enemy Design](#Enemy-Design)  
 2.1 [Grub and Mama](#Grub-and-Mama)  
-2.2 [Scorpion](#Scorpion)  
+2.2 [Scorpion](#Scorps)  
 2.3 [Beetle](#Beetle)  
 2.4 [Drone](#Drone)  
 2.5 [Carrier](#Carrier)  
