@@ -128,15 +128,15 @@ Below are the seven tower types we are planning on implementing with images and 
 | Upgrade 2 	| Better Aim 	| More Pierce 	|
 | Upgrade 3 	| More Damage 	| Faster Fire Rate 	|
 
-## Enemy Design
+### Enemy Design
 Below are the designs for the enemies that we are planning on implementing.
 
 ![Enemy Design](https://user-images.githubusercontent.com/61849718/93927349-bb1ae100-fce6-11ea-8fef-72460711afae.png)
 
-## Props
+### Props
 Here are some props that spice up the look of the levels.
 ![Props](https://cdn.discordapp.com/attachments/745811472273375245/759127673007112252/unknown.png)
 
-## Walls and Play Tiles
+### Walls and Play Tiles
 These walls and tiles are used to both make the levels look good and to place towers on.
 ![Walls and Play Tiles](https://cdn.discordapp.com/attachments/745811472273375245/759127710915756093/unknown.png)
