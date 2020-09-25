@@ -158,44 +158,44 @@ These are background images for menus and levels.
 ![5](https://user-images.githubusercontent.com/27519133/94308566-b18eb480-ff44-11ea-8e6a-51a65518ecc0.png)
 ![6](https://user-images.githubusercontent.com/27519133/94308568-b2274b00-ff44-11ea-91d3-8d4e1c85e889.png)
 
-### Wireframe
+## Wireframe
 
-## Welcome Screen
+### Welcome Screen
 
 ![0](https://user-images.githubusercontent.com/69769204/94309989-e996f700-ff46-11ea-9696-506a2fa1cbbb.png)
 
-## Level Select
+### Level Select
 
 ![1](https://user-images.githubusercontent.com/69769204/94309976-e865ca00-ff46-11ea-8614-260b05e9bd99.png)
 
-## Level 1
+### Level 1
 
 ![2](https://user-images.githubusercontent.com/69769204/94309975-e7cd3380-ff46-11ea-93f6-7e0ab937c770.png)
 
-## Play Area
+### Play Area
 
 ![3](https://user-images.githubusercontent.com/69769204/94309984-e8fe6080-ff46-11ea-8baf-f41e3fe6ffba.png)
 
-## Play Area tower selected on left
+### Play Area tower selected on left
 
 ![4](https://user-images.githubusercontent.com/69769204/94309980-e8fe6080-ff46-11ea-80eb-d5488be8840c.png)
 
-## Play Area tower selected on right
+### Play Area tower selected on right
 
 ![5](https://user-images.githubusercontent.com/69769204/94309982-e8fe6080-ff46-11ea-8965-87a6ad7ed193.png)
 
-## Pause Screen
+### Pause Screen
 
 ![6](https://user-images.githubusercontent.com/69769204/94309977-e865ca00-ff46-11ea-99eb-d4eaed971a9c.png)
 
-## Scene Example
+### Scene Example
 
 ![7](https://user-images.githubusercontent.com/69769204/94309985-e996f700-ff46-11ea-81e0-ff94038b099b.png)
 
-## Achievements
+### Achievements
 
 ![8](https://user-images.githubusercontent.com/69769204/94309972-e7cd3380-ff46-11ea-9e0d-0b499bb68d5b.png)
 
-## Settings
+### Settings
 
 ![9](https://user-images.githubusercontent.com/69769204/94309988-e996f700-ff46-11ea-8e76-565e5a1d3c14.png)
