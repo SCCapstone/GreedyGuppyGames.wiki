@@ -1,6 +1,11 @@
-# Week of 9/12/2020 - 9/18/2020:
+# Week of 9/19/2020 - 9/25/2020:
+* Began working on Research milestone
+* Created Achievements and Dialogue design wireframe
+
+# Week of 9/13/2020 - 9/18/2020:
 * Basic dialogue layout achieved
 * Continued Unity familiarization in preparation for research milestone
+
 # Week of 9/6/2020 - 9/12/2020:
 * Starting using Github with Unity
 * Created basic storyboard for design milestone
