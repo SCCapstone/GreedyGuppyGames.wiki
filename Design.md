@@ -234,8 +234,7 @@ Dialogue would happen at the beginning and/or end of a level, most UI elements w
 Achievements show requirements when hovered over. Icons would be grayed out when not achieved and will display when achieved.   
 ![8](https://user-images.githubusercontent.com/47677672/94313847-75ac1d00-ff4d-11ea-9ff4-0c0dad78dab7.png)  
 ### Settings  
-Here players can control the volume of the game and music. Players can also delete their save file if they want to start the game from the beginning. 
-![9](https://user-images.githubusercontent.com/47677672/94344578-63ce8680-ffee-11ea-8307-3e191c2aa24b.png)
+Here players can control the volume of the game and music. Players can also delete their save file if they want to start the game from the beginning.  ![9](https://user-images.githubusercontent.com/47677672/94344578-63ce8680-ffee-11ea-8307-3e191c2aa24b.png)
 
 ## Color Scheme
 ### Human
