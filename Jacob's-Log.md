@@ -21,5 +21,6 @@
 # Week of 9/20/2020 - 9/26/2020
 * Begin on Tower Defense tutorial project.
 * Added the wireframe images to the design page.
+* Fixed a few grammar issues and aligned text for the wireframe descriptions.
 # Week of 9/27/2020 - 10/3/2020
 * ...
