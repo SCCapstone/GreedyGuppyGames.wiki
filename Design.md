@@ -211,6 +211,9 @@ These are background images for menus and levels.
 ### Level Select  
 ![1](https://user-images.githubusercontent.com/69769204/94309976-e865ca00-ff46-11ea-8614-260b05e9bd99.png)  
 ### Level 1  
+
+After selecting a level in the level select you will see a preview of the map and what it looks like before loading into the play area. There is still an option to back out or go to any of the other menu functions from this point before moved to the actual game.
+
 ![2](https://user-images.githubusercontent.com/69769204/94309975-e7cd3380-ff46-11ea-93f6-7e0ab937c770.png)  
 ### Play Area  
 
