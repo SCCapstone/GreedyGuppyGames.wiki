@@ -207,59 +207,35 @@ These are background images for menus and levels.
 
 ## Wireframe  
 ### Welcome Screen  
+Players are met by this screen when they load the game. There are 4 buttons and one link. When a player click/selects the Play button the Level Select screen will load. If the player instead selects the Quit button, the game will close. The Settings button will load the Settings screen and the Achievements button will load the Achievements screen. The link at the bottom of the Welcome screen will take the player to our Github Wiki page.  
 ![0](https://user-images.githubusercontent.com/69769204/94309989-e996f700-ff46-11ea-9696-506a2fa1cbbb.png)  
 ### Level Select  
+The Level select screen displays the levels that are available or locked to the player. There is a button(right facing arrow) to move to the next page with more levels. When a player selects a level, a preview of the map will load. The House button returns the player to the Welcome screen. The cog/gear button will load the Settings screen. The Trophy button will load the achievements screen.  
 ![1](https://user-images.githubusercontent.com/69769204/94309976-e865ca00-ff46-11ea-8614-260b05e9bd99.png)  
 ### Level 1  
-
-After selecting a level in the level select you will see a preview of the map and what it looks like before loading into the play area. There is still an option to back out or go to any of the other menu functions from this point before moved to the actual game.
-
+After selecting a level in the Level select screen you will see a preview of the map and what it looks like before loading into the play area. When a player click/selects the preview image, the Play area screen will load. There is an option to return to the Level select screen(back arrow). The cog/gear button will load the Settings screen. The Trophy button will load the achievements screen.  
 ![2](https://user-images.githubusercontent.com/69769204/94309975-e7cd3380-ff46-11ea-93f6-7e0ab937c770.png)  
 ### Play Area  
-
-Play button starts the round and changes to fast forward when round starts and then back at the end of the round  
-Tower buttons will select the tower  
-Settings button is the pause/settings menu in game  
-You can also hit esc to bring up the pause / settings menu  
-Round displays the current round  
-The heart is life total left  
-The dollars is total money   
-The towers are all clickable at the bottom if you have money to buy them  
-If you can buy a tower you have the ability to place them on the map in an available location (shown as the highlighted blue box in the center  of the wireframe)  
-The images of towers will be an image of the specific tower but it will not have a background once we set it up in the game  
-
+The Play button starts the round, it changes to a fast forward button when the round starts and then reverts back to the Play button at the end of a round. The Settings button is the pause/settings menu in game(Player can also hit esc key to bring up the pause/settings menu). At the top of the screen the current round will be displayed. The heart is the total life left, the dollars is the amount of money the player has. The ribbon across the bottom of the screen will allow the player to select towers. The towers are all clickable(green if available, red if not available), if the player has enough money to buy them the player can place them on the map in an available location(shown as the highlighted blue box in the center of the play area). The images of towers will be an image of the specific tower but it will not have a background once we set it up in the game.  
 ![3](https://user-images.githubusercontent.com/69769204/94309984-e8fe6080-ff46-11ea-8baf-f41e3fe6ffba.png)  
 ### Play Area tower selected on left  
-
-When a tower is selected that has been placed on the map it brings up the upgrade menu  
-If an upgrade is buyable it will show as white  
-If an upgrade is not buyable it will be greyed out  
-The sell button will show how much the tower can be sold for  
-You can exit this menu by hitting the x or clicking off the window that comes up  
-
+When a tower is selected that has been placed on the map it brings up the upgrade menu. If an upgrade is purchasable it will show as white, if not it will be greyed out. The sell button will show how much the tower can be sold for. The player can exit this menu by either clicking the X button or clicking off the window. This menu will only display if the tower is placed or has been placed on the _**right**_ side of the play area.  
 ![4](https://user-images.githubusercontent.com/69769204/94309980-e8fe6080-ff46-11ea-80eb-d5488be8840c.png)  
 ### Play Area tower selected on right  
-
-
-
+When a tower is selected that has been placed on the map it brings up the upgrade menu. If an upgrade is purchasable it will show as white, if not it will be greyed out. The sell button will show how much the tower can be sold for. The player can exit this menu by either clicking the X button or clicking off the window. This menu will only display if the tower is placed or has been placed on the _**left**_ side of the play area.  
 ![5](https://user-images.githubusercontent.com/69769204/94309982-e8fe6080-ff46-11ea-8965-87a6ad7ed193.png)  
 ### Pause Screen  
-
-The images of towers will be an image of the specific tower but it will not have a background once we set it up in the game.
-
+The game is paused with the option to go back home or restart the match, it can be unpaused by clicking the X button or pressing esc key.  
 ![6](https://user-images.githubusercontent.com/69769204/94309977-e865ca00-ff46-11ea-99eb-d4eaed971a9c.png)  
 ### Scene Example
-Dialogue would happen at the beginning and/or end of a level, most UI elements would be removed with a image representing the speaker on the bottom left and a dialogue box with their name and what they are saying across the bottom of the screen next to them.
-
+Dialogue would happen at the beginning and/or end of a level, most UI elements will be removed. An image representing the speaker will be displayed on the bottom left corner of the screen. A dialogue box with their name and what they are saying will be displayed across the bottom of the screen next to their image.  
 ![7](https://user-images.githubusercontent.com/47677672/94314529-a93b7700-ff4e-11ea-8503-2f0ef32428eb.png)  
 ### Achievements
-Achievements would be hover over to show requirements and Icons would be grayed out when not achieved and brightened up when achieved.   
-
+Achievements show requirements when hovered over. Icons would be grayed out when not achieved and will display when achieved.   
 ![8](https://user-images.githubusercontent.com/47677672/94313847-75ac1d00-ff4d-11ea-9ff4-0c0dad78dab7.png)  
 ### Settings  
-Here players can control the volume of the game and music as well as delete their save file if they want to start the game from the beginning again. 
-
-![9](https://user-images.githubusercontent.com/69769204/94309988-e996f700-ff46-11ea-8e76-565e5a1d3c14.png)
+Here players can control the volume of the game and music. Players can also delete their save file if they want to start the game from the beginning. 
+![9](https://user-images.githubusercontent.com/47677672/94344578-63ce8680-ffee-11ea-8307-3e191c2aa24b.png)
 
 ## Color Scheme
 ### Human
