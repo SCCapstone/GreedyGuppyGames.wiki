@@ -9,3 +9,7 @@ I created 5 maps in Unity. The first is a blank slate to easily construct more c
 ### Sep 20, 2020:
 
 I continued to follow a unity tutorial. I created waypoints and enemies to follow them. I then created a few C# scripts to track the waypoints and have the enemies follow them to the end of the map's path. Next, I created a virtual game master script who controls when and how many enemies spawn. Lastly, I created a basic countdown timer and added it to the UI to show the player when the next wave is going to spawn. 
+
+### Sep 27, 2020:
+
+I created the settings screen for the design mockup, wrote design descriptions for each enemy unit, and collected the colors we had chosen to use into 3 distinct color palettes (one for humans, one for aliens, and one for the UI). I've also continued working on my personal project. I've created turrets that have a range of tracking that follows the first enemy to come into said range until it leaves, then they move to the next to have entered. I've also made a bullet that is fired out of the tower and targets an enemy. Once the bullet reaches the enemy it is destroyed in a small particle effect and kills the enemy.
