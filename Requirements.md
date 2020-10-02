@@ -8,6 +8,7 @@ Play a level
 ## 1 Map
 1.1 Creation of a single basic map  
 1.2 User can select [levels](https://user-images.githubusercontent.com/69769204/94309976-e865ca00-ff46-11ea-8614-260b05e9bd99.png)  
+<a href="https://user-images.githubusercontent.com/69769204/94309976-e865ca00-ff46-11ea-8614-260b05e9bd99.png" target="_blank">levels</a>   
 1.3 User can unlock levels  
 1.4 User can replay levels  
 1.5 Addition of more maps  
