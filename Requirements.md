@@ -1,10 +1,14 @@
 ## Proof of Concept:
-Map  
-Enemy  
-Tower   
-Enemy movement  
-Round  
-Play a level  
+1.1 Create a Map  
+1.2 Implement an Enemy  
+1.3 Implement a Tower   
+1.4 Make the enemies move along a path towards user base  
+1.5 Make the towers follow enemies  
+1.6 Make towers shoot projectiles at enemies  
+1.7 Enemies can die when their health is depleted  
+1.8 User base can be destroyed by enemies when health is depleted  
+1.9 Add rounds  
+1.10 Play a level  
 ## 1 Map
 1.1 Creation of a single basic map  
 1.2 User can select [levels](https://user-images.githubusercontent.com/69769204/94309976-e865ca00-ff46-11ea-8614-260b05e9bd99.png)    
