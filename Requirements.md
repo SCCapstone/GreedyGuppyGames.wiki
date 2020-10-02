@@ -1,6 +1,6 @@
 A single map  
 Single enemy  
-Single tower 
+Single tower   
 Enemy movement  
 Settings  
 Rounds  
