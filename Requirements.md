@@ -11,7 +11,7 @@
 1.9 Upgrades for basic tower  
 1.10 Add more towers  
 1.11 Add more enemies  
-1.12 Allow user to place towers
+1.12 Allow user to place towers  
 1.13 Add rounds  
 1.14 Play a level  
 ## 1 Map
