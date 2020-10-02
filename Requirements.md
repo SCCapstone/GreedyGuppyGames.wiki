@@ -33,7 +33,7 @@
 ## 4 Round
 4.1 User can play rounds of a level  
 ## 5 Settings
-5.1 User can modify the sound of the game and music  
+5.1 User can [modify](https://user-images.githubusercontent.com/47677672/94344578-63ce8680-ffee-11ea-8307-3e191c2aa24b.png) the sound of the game and music  
 5.2 User can delete their account  
 ## 6 Achievements
 6.1 User can earn achievements by completing certain tasks  
