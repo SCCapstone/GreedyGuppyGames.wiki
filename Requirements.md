@@ -16,6 +16,7 @@ Play a level
 2.2 User will see enemies move along a path towards the user's base  
 2.3 User's base is attacked by enemies if they reach the base  
 2.4 Enemies die when their health is depleted  
+2.5 Add more enemies    
 ## 3 Tower
 3.1 Implementation of a single basic tower  
 3.2 Towers can track and follow the enemy  
