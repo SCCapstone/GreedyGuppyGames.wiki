@@ -1,7 +1,7 @@
 ## Proof of Concept:
 1.1 Create a basic Map  
-1.2 Implement an basic Enemy  
-1.3 Implement a basic Tower   
+1.2 Implement an Enemy(grub)  
+1.3 Implement a Tower(basic)  
 1.4 Make the enemies move along a path towards user's base  
 1.5 Make the towers follow enemies  
 1.6 Make towers shoot projectiles at enemies  
