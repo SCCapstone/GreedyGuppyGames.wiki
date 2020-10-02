@@ -38,7 +38,7 @@
 ## 4 Round
 4.1 User can play rounds of a level  
 ## 5 Settings
-5.1 User can modify the sound of the game and music[4.10](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Settings)  
+5.1 User can modify the sound of the game and music [4.10](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Settings)  
 5.2 User can delete their account  
 ## 6 Achievements
 6.1 User can earn achievements by completing certain tasks  
