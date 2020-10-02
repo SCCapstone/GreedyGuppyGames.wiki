@@ -1,18 +1,19 @@
 ## Proof of Concept:
-1.1 Create a basic Map  
-1.2 Implement an Enemy(Grub)  
-1.3 Implement a Tower(Basic)  
-1.4 Make the enemies move along a path towards user's base  
-1.5 Make the towers follow enemies  
-1.6 Make towers shoot projectiles at enemies  
-1.7 Enemies spawn in waves   
-1.8 Enemies can die when their health is depleted  
-1.9 User's base can be destroyed by enemies when health is depleted  
-1.10 Upgrades for basic tower  
-1.11 Add more towers(Cannon, Electric, Flame Thrower, Laser, Machine Gun, and Support)  
-1.12 Add more enemies(Mamas, Scorps, Beetles, Drones, and Carriers)   
-1.13 Allow user to place towers  
-1.14 Play a level  
+1. Create a basic Map  
+2. Implement an Enemy(Grub)  
+3. Implement a Tower(Basic)  
+4. Make the enemies move along a path towards user's base  
+5. Make the towers follow enemies  
+6. Make towers shoot projectiles at enemies  
+7. Enemies spawn in waves   
+8. Enemies can die when their health is depleted  
+9. User's base can be destroyed by enemies when health is depleted  
+10. Upgrades for basic tower  
+11. Add more towers(Cannon, Electric, Flame Thrower, Laser, Machine Gun, and Support)  
+12. Add more enemies(Mamas, Scorps, Beetles, Drones, and Carriers)   
+13. Add UI elements (money, round, lives, place to buy towers)  
+14. Allow user to place towers  
+15. Play a level  
 ## 1 Map
 1.1 Creation of a single basic map  
 1.2 User can select levels, see DI [4.2](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Level-Select)  
