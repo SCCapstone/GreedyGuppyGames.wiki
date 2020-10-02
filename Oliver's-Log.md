@@ -58,3 +58,4 @@
 ## 9/24/2020
 * I added the tower design tables on the design wiki
 * I created the first part of the links in the wiki to the tower designs
+# 9/28/2020 - 10/03/2020
