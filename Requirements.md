@@ -20,9 +20,9 @@ User can delete their account
 ## Achievements
 User can earn achievements by completing certain tasks  
 ## User UI
-Users can select towers
-Users can place towers
-Users can pause the game
+Users can select towers  
+Users can place towers  
+Users can pause the game  
 
 # Proof of Concept:
 Map  
