@@ -21,7 +21,7 @@
 1.4 User can replay levels  
 1.5 Addition of more maps  
 ## 2 Enemy
-2.1 Implementation of a single basic [enemy](https://user-images.githubusercontent.com/61849718/94964298-92a19c80-04c7-11eb-9764-155171b07f19.png)  
+2.1 Implementation of a single basic [enemy](https://user-images.githubusercontent.com/69769204/94964371-b4028880-04c7-11eb-9a2a-9709ed102fc7.jpg)  
 2.2 User will see enemies move along a path towards the user's base  
 2.3 User's base is attacked by enemies if they reach the base  
 2.4 Enemies die when their health is depleted  
