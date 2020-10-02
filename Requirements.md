@@ -22,7 +22,7 @@
 2.4 Enemies die when their health is depleted  
 2.5 Add more enemies    
 ## 3 Tower
-3.1 Implementation of a single basic tower  
+3.1 Implementation of a single [basic tower](https://user-images.githubusercontent.com/69769204/94101621-391ddb80-fdfe-11ea-8d8a-5380655e6e89.jpg)  
 3.2 Towers can track and follow the enemy  
 3.3 Towers fire projectiles at enemy  
 3.4 User can place towers  
