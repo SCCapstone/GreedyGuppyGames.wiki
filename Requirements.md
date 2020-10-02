@@ -1,7 +1,7 @@
 ## Proof of Concept:
 1.1 Create a basic Map  
-1.2 Implement an Enemy(grub)  
-1.3 Implement a Tower(basic)  
+1.2 Implement an Enemy(Grub)  
+1.3 Implement a Tower(Basic)  
 1.4 Make the enemies move along a path towards user's base  
 1.5 Make the towers follow enemies  
 1.6 Make towers shoot projectiles at enemies  
@@ -9,8 +9,8 @@
 1.8 Enemies can die when their health is depleted  
 1.9 User's base can be destroyed by enemies when health is depleted  
 1.10 Upgrades for basic tower  
-1.11 Add more towers  
-1.12 Add more enemies  
+1.11 Add more towers(Cannon, Electric, Flame Thrower, Laser, Machine Gun, and Support)  
+1.12 Add more enemies(Mamas, Scorps, Beetles, Drones, and Carriers)   
 1.13 Allow user to place towers  
 1.14 Add rounds  
 1.15 Play a level  
@@ -21,29 +21,29 @@
 1.4 User can replay levels  
 1.5 Addition of more maps  
 ## 2 Enemy
-2.1 Implementation of a single basic enemy see DI [2.1](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Grubs-and-Mamas)    
+2.1 Implementation of a single enemy(Grub), see DI [2.1](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Grubs-and-Mamas)    
 2.2 User will see enemies move along a path towards the user's base  
 2.3 User's base is attacked by enemies if they reach the base  
 2.4 Enemies die when their health is depleted  
-2.5 Add more enemies    
+2.5 Addition of more enemies(Mamas, Scorps, Beetles, Drones, and Carriers)  
 ## 3 Tower
-3.1 Implementation of a single DI [1.1](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Basic-Tower-Design)  
+3.1 Implementation of a single tower(Basic), see DI [1.1](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Basic-Tower-Design)  
 3.2 Towers can track and follow the enemy  
 3.3 Towers fire projectiles at enemy  
 3.4 User can place towers  
 3.5 User can buy towers  
 3.6 User can unlock towers  
 3.7 User can upgrade towers   
-3.8 Addition of more towers
+3.8 Addition of more towers(Cannon, Electric, Flame Thrower, Laser, Machine Gun, and Support)  
 ## 4 Round
 4.1 User can play rounds of a level  
 ## 5 Settings
-5.1 User can modify the sound of the game and music [4.10](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Settings)  
+5.1 User can modify the sound of the game and music, see DI [4.10](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Settings)  
 5.2 User can delete their account  
 ## 6 Achievements
-6.1 User can earn achievements by completing certain tasks  
+6.1 User can earn achievements by completing certain tasks, see DI [4.9](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Achievements)  
 ## 7 User UI
-7.1 Users can select towers [4.5](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Play-Area-tower-selected-on-left)  
+7.1 Users can select towers, see DI [4.5](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Play-Area-tower-selected-on-left)  
 7.2 Users can place towers  
 7.3 Users can pause the game  
 7.4 Users can close the game  
