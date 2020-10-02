@@ -41,6 +41,9 @@
 Below are the seven tower types we are planning on implementing with images and descriptions of upgrades included. The tower models came from [u/QuaterniusDev](https://www.reddit.com/user/QuaterniusDev/) on Reddit and his website can be found [here](http://quaternius.com/). The original files for the towers can be found [here](https://drive.google.com/drive/folders/1HenXNzxU2HJMDOGQj9LKRHk9eHrBgoya).
 
 ### Basic Tower Design
+
+![Single Basic Tower](https://user-images.githubusercontent.com/69769204/94964371-b4028880-04c7-11eb-9a2a-9709ed102fc7.jpg)
+
 ![Basic Tower Designs](https://user-images.githubusercontent.com/69769204/94101621-391ddb80-fdfe-11ea-8d8a-5380655e6e89.jpg)
 
 | Trait 	| Description 	|  	|
