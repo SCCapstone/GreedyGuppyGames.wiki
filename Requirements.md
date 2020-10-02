@@ -21,13 +21,13 @@
 1.4 User can replay levels  
 1.5 Addition of more maps  
 ## 2 Enemy
-2.1 Implementation of a single basic [enemy](https://user-images.githubusercontent.com/69769204/94964371-b4028880-04c7-11eb-9a2a-9709ed102fc7.jpg)  
+2.1 Implementation of a single basic [enemy](https://user-images.githubusercontent.com/61849718/94964298-92a19c80-04c7-11eb-9764-155171b07f19.png)  
 2.2 User will see enemies move along a path towards the user's base  
 2.3 User's base is attacked by enemies if they reach the base  
 2.4 Enemies die when their health is depleted  
 2.5 Add more enemies    
 ## 3 Tower
-3.1 Implementation of a single [basic tower](https://user-images.githubusercontent.com/69769204/94101621-391ddb80-fdfe-11ea-8d8a-5380655e6e89.jpg)  
+3.1 Implementation of a single [basic tower](https://user-images.githubusercontent.com/69769204/94964371-b4028880-04c7-11eb-9a2a-9709ed102fc7.jpg)  
 3.2 Towers can track and follow the enemy  
 3.3 Towers fire projectiles at enemy  
 3.4 User can place towers  
