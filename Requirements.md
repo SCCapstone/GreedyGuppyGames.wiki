@@ -1,11 +1,11 @@
 # Proof of Concept:
-A single map  
-Single enemy  
-Single tower   
+Map  
+Enemy  
+Tower   
 Enemy movement  
-Settings  
 Rounds  
 Play a level  
 
-## Polish:
+# Polish:
 User UI
+
