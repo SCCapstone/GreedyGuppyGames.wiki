@@ -47,4 +47,7 @@
 7.2 Users can place towers  
 7.3 Users can pause the game  
 7.4 Users can close the game  
+## 8 Dialogue  
+8.1 Users will be presented with a background of the events that have taken place before the game's timeline
+8.2 Periodically users will be shown dialogue before or after a level, to make the game feel more lived in
 
