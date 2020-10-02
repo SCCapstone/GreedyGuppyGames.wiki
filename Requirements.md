@@ -9,7 +9,7 @@ Play a level
 1.1 Creation of a single basic map  
 1.2 User can select levels  
 1.3 User can unlock levels  
-1.4 User can replay levels 
+1.4 User can replay levels  
 1.5 Addition of more maps  
 ## 2 Enemy
 2.1 Implementation of a single basic enemy  
