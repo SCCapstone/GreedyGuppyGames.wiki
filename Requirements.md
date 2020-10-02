@@ -2,11 +2,11 @@
 1.1 Create a Map  
 1.2 Implement an Enemy  
 1.3 Implement a Tower   
-1.4 Make the enemies move along a path towards user base  
+1.4 Make the enemies move along a path towards user's base  
 1.5 Make the towers follow enemies  
 1.6 Make towers shoot projectiles at enemies  
 1.7 Enemies can die when their health is depleted  
-1.8 User base can be destroyed by enemies when health is depleted  
+1.8 User's base can be destroyed by enemies when health is depleted  
 1.9 Add rounds  
 1.10 Play a level  
 ## 1 Map
