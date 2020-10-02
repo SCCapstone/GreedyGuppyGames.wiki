@@ -157,7 +157,7 @@ Below are the designs for the enemies that we are planning on implementing. The 
 
 ### Grubs and Mamas
 ![Enemy Design](https://user-images.githubusercontent.com/61849718/94310323-780b7880-ff47-11ea-8e44-1e20a3eafea7.png)
-
+![](https://gyazo.com/c171d384795e9fe199ba0cd391422b89)
 Grubs are your standard early game "grunt" unit. They die fast and offer little cash when killed individually. They exist to allow players to build up early cash to then branch out in their tower configuration. Mamas on the other hand are fairly healthy and explode into a bunch of Grubs when killed. Their purpose is to give their babies a fighting chance of making it to the end.
 
 ### Scorps
