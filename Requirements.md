@@ -38,12 +38,12 @@
 ## 4 Round
 4.1 User can play rounds of a level  
 ## 5 Settings
-5.1 User can DI [4.1](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Settings) the sound of the game and music  
+5.1 User can modify the sound of the game and music[4.10](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Settings)  
 5.2 User can delete their account  
 ## 6 Achievements
 6.1 User can earn achievements by completing certain tasks  
 ## 7 User UI
-7.1 Users can [select towers](https://user-images.githubusercontent.com/69769204/94309980-e8fe6080-ff46-11ea-80eb-d5488be8840c.png)  
+7.1 Users can select towers [4.5](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Play-Area-tower-selected-on-left)  
 7.2 Users can place towers  
 7.3 Users can pause the game  
 7.4 Users can close the game  
