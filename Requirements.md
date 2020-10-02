@@ -12,7 +12,6 @@
 1.11 Add more towers(Cannon, Electric, Flame Thrower, Laser, Machine Gun, and Support)  
 1.12 Add more enemies(Mamas, Scorps, Beetles, Drones, and Carriers)   
 1.13 Allow user to place towers  
-1.14 Add rounds  
 1.15 Play a level  
 ## 1 Map
 1.1 Creation of a single basic map  
