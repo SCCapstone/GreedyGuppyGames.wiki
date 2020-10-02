@@ -20,11 +20,11 @@ Play a level
 3.1 Implementation of a single basic tower  
 3.2 Towers can track and follow the enemy  
 3.3 Towers fire projectiles at enemy  
-3.3 User can place towers 
-3.4 User can buy towers  
-3.5 User can unlock towers  
-3.6 User can upgrade towers   
-3.7 Addition of more towers
+3.4 User can place towers  
+3.5 User can buy towers  
+3.6 User can unlock towers  
+3.7 User can upgrade towers   
+3.8 Addition of more towers
 ## 4 Round
 4.1 User can play rounds of a level  
 ## 5 Settings
