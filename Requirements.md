@@ -16,7 +16,7 @@
 1.15 Play a level  
 ## 1 Map
 1.1 Creation of a single basic map  
-1.2 User can select levels see DI[4.2](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Level-Select)  
+1.2 User can select levels see DI [4.2](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Level-Select)  
 1.3 User can unlock levels  
 1.4 User can replay levels  
 1.5 Addition of more maps  
