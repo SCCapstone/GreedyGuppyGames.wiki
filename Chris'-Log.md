@@ -18,4 +18,5 @@ Finishing up gathering enemy assets and begin designing what their role would be
 Displayed enemy assets purchased on unity store and begin editing them with the different animations and walk cycles. Continuing the unity tutorials and making my smaller version for the personal research milestone. Worked on possible enemy death animations and working in mechanim for these enemies.
 
 **Week of 9/27 :**
+Working on my personal version for the research milestone and continuing unity research.
  
