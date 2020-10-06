@@ -23,4 +23,7 @@
 * Added the wireframe images to the design page.
 * Fixed a few grammar issues and aligned text for the wireframe descriptions.
 # Week of 9/27/2020 - 10/3/2020
+* Wrote a large portion of the requirements page.
+* Continued working on tower defense tutorial.
+# Week of 10/4/2020 - 10/10/2020
 * ...
