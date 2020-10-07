@@ -59,3 +59,11 @@
 * I added the tower design tables on the design wiki
 * I created the first part of the links in the wiki to the tower designs
 # 9/28/2020 - 10/03/2020
+## 10/2/2020
+* I added and edited some info on the Requirements wiki page 
+# 10/4/2020 - 10/11/2020
+## 10/5/2020
+* I implemented the basics of the map on my personal repo
+## 10/6/2020
+* I added enemy movement functionality to my personal repo
+* I added the basic turret functionality to my personal repo
