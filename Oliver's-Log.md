@@ -67,3 +67,6 @@
 ## 10/6/2020
 * I added enemy movement functionality to my personal repo
 * I added the basic turret functionality to my personal repo
+## 10/7/2020
+* I added the cannon tower functionality to my personal repo
+* I added a shop and UI functionality
