@@ -1,32 +1,40 @@
-# Week of 8/16/2020 - 8/22/2020
-* Began working on a Unity 2D game tutorial.
-# Week of 8/23/2020 - 8/29/2020
-* Continued to work on Unity 2D game tutorial.
-* Watched a few Unity tutorial videos.
-* Contributed to my portion of the About Us page.
+# Week of 10/11/2020 - 10/17/2020
+* ...
+
+# Week of 10/4/2020 - 10/10/2020
+* Added more to the Requirements page.  
+* Started another project for the research milestone.  
+
+# Week of 9/27/2020 - 10/3/2020
+* Wrote a large portion of the requirements page.
+* Continued working on tower defense tutorial.
+
+# Week of 9/20/2020 - 9/26/2020
+* Begin on Tower Defense tutorial project.
+* Added the wireframe images to the design page.
+* Fixed a few grammar issues and aligned text for the wireframe descriptions.
+
+# Week of 9/13/2020 - 9/19/2020
+* Began working on game project for personal repo.
+* Finished mini game tutorial.
+* Worked on Balsamiq wireframe for design milestone.
+
+# Week of 9/6/2020 - 9/12/2020
+* Finished Unity 2D game tutorial.
+* Continued working on Unity 3D game tutorial.
+* Gathered assets for design milestone.
+
 # Week of 8/30/2020 - 9/5/2020
 * Continued on Unity 2D game tutorial.
 * Started working on Unity 3D game tutorial.
 * Watched design process, team work, github issues videos.
 * Created a persona with three short stories.
 * Started search for game assets.
-# Week of 9/6/2020 - 9/12/2020
-* Finished Unity 2D game tutorial.
-* Continued working on Unity 3D game tutorial.
-* Gathered assets for design milestone.
-# Week of 9/13/2020 - 9/19/2020
-* Began working on game project for personal repo.
-* Finished mini game tutorial.
-* Worked on Balsamiq wireframe for design milestone.
-# Week of 9/20/2020 - 9/26/2020
-* Begin on Tower Defense tutorial project.
-* Added the wireframe images to the design page.
-* Fixed a few grammar issues and aligned text for the wireframe descriptions.
-# Week of 9/27/2020 - 10/3/2020
-* Wrote a large portion of the requirements page.
-* Continued working on tower defense tutorial.
-# Week of 10/4/2020 - 10/10/2020
-* Added more to the Requirements page.  
-* Started another project for the research milestone.  
-# Week of 10/11/2020 - 10/17/2020
-* ...
+
+# Week of 8/23/2020 - 8/29/2020
+* Continued to work on Unity 2D game tutorial.
+* Watched a few Unity tutorial videos.
+* Contributed to my portion of the About Us page.
+
+# Week of 8/16/2020 - 8/22/2020
+* Began working on a Unity 2D game tutorial.
