@@ -27,8 +27,8 @@
 2.1 Implement an enemy(Grub), see DI [2.1](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Grubs-and-Mamas)    
 2.2 Make the enemies move along a path towards user's base  
 2.3 Enemies spawn in waves   
-2.4 User's base loses health when enemies reach the base   
-2.5 Enemies can die when their health is depleted   
+2.4 Enemies can die when their health is depleted  
+2.5 User's base loses health when enemies reach the base   
 2.6 Add more enemies(Mamas, Scorps, Beetles, Drones, and Carriers)  
 ## 3 Tower
 3.1 Implement a tower(Basic), see DI [1.1](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Basic-Tower-Design)  
