@@ -17,3 +17,7 @@ I created the settings screen for the design mockup, wrote design descriptions f
 ### Oct 4, 2020:
 
 This week I added an economy to my game where enemies give money when killed and towers require money to build. I also worked on the UI and it now shows your money, lives (hull integrity), the cost of turrets, and a color for when you try to buy a turret you can't afford. I've also added a particle effect when you build turrets. Lives functionality was also added (making the lives UI element actually function). Lastly, I added a game over screen that pops up when the player runs out of lives. The screen shows how many waves the player survived (a score) and prompts them to try again or to quit the game. The game now has a fail state (losing all of our lives) and a win condition (getting a high score). 
+
+### Oct 11, 2020:
+
+Tweaked minor elements of the game such as lowering starting money, increasing wave timers, and adding collision to the static props so that you cannot build on them. I then created builds of the game for both windows and browsers (chrome, firefox, edge, and opera). Lastly, I created a video of my demo for the research milestone. 
