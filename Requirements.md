@@ -7,14 +7,15 @@
 6. Make towers shoot projectiles at enemies  
 7. Enemies spawn in waves   
 8. Enemies can die when their health is depleted  
-9. User's base can be destroyed by enemies when health is depleted  
-10. Users can place towers
-11. User can buy towers 
-12. Add UI elements (money, round, lives, place to buy towers)
-13. Upgrades for basic tower  
-14. Add more towers(Cannon, Electric, Flame Thrower, Laser, Machine Gun, and Support)  
-15. Add more enemies(Mamas, Scorps, Beetles, Drones, and Carriers)    
-16. Play a level  
+9. User's base is attacked by enemies if they reach the base
+10. User's base can be destroyed by enemies when health is depleted  
+11. Users can place towers
+12. User can buy towers 
+13. Add UI elements (money, round, lives, place to buy towers)
+14. Upgrades for basic tower  
+15. Add more towers(Cannon, Electric, Flame Thrower, Laser, Machine Gun, and Support)  
+16. Add more enemies(Mamas, Scorps, Beetles, Drones, and Carriers)    
+17. Play a level  
 ## 1 Map
 1.1 Creation a basic map  
 1.2 User's base can be destroyed by enemies when health is depleted  
