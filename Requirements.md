@@ -12,10 +12,11 @@
 11. Users can place towers
 12. User can buy towers 
 13. Add UI elements (money, round, lives, place to buy towers)
-14. Upgrades for basic tower  
-15. Add more towers(Cannon, Electric, Flame Thrower, Laser, Machine Gun, and Support)  
-16. Add more enemies(Mamas, Scorps, Beetles, Drones, and Carriers)    
-17. Play a level  
+14. Users can select towers, see DI [4.5](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Play-Area-tower-selected-on-left)  
+15. Upgrades for basic tower  
+16. Add more towers(Cannon, Electric, Flame Thrower, Laser, Machine Gun, and Support)  
+17. Add more enemies(Mamas, Scorps, Beetles, Drones, and Carriers)    
+18. Play a level  
 ## 1 Map
 1.1 Creation a basic map  
 1.2 User's base can be destroyed by enemies when health is depleted  
@@ -47,10 +48,10 @@
 ## 6 Achievements
 6.1 User can earn achievements by completing certain tasks, see DI [4.9](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Achievements)  
 ## 7 User UI
-7.1 Users can select towers, see DI [4.5](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Play-Area-tower-selected-on-left)  
-7.2 Users can place towers  
-7.3 User can buy towers  
-7.4 Add UI elements (money, round, lives, place to buy towers)  
+7.1 Users can place towers  
+7.2 User can buy towers  
+7.3 Add UI elements (money, round, lives, place to buy towers)  
+7.4 Users can select towers, see DI [4.5](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Play-Area-tower-selected-on-left)  
 7.5 Users can pause the game   
 7.6 Users can close the game  
 
