@@ -26,4 +26,7 @@
 * Wrote a large portion of the requirements page.
 * Continued working on tower defense tutorial.
 # Week of 10/4/2020 - 10/10/2020
+* Added more to the Requirements page.  
+* Started another project for the research milestone.  
+# Week of 10/11/2020 - 10/17/2020
 * ...
