@@ -58,7 +58,7 @@
  
 ## 8 Dialogue  
 8.1 Users will be presented with a background of the events that have taken place before the game's timeline  
-8.2 Periodically users will be shown dialogue before or after a level, to make the game feel more lived in  
+8.2 Periodically users will be shown dialogue before or after a level, to make the game feel more lived in, see DI [4.8](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Scene-Example)  
 ## 9 Camera  
 9.1 Add camera isolation on towers  
 ## 10 End
