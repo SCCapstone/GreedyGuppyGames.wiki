@@ -11,7 +11,7 @@
 10. User's base can be destroyed by enemies when health is depleted  
 11. Users can place towers
 12. User can buy towers 
-13. Add UI elements (money, round, lives, place to buy towers)
+13. Add UI elements (money, round, lives, shop)
 14. Users can select towers  
 15. Upgrades for basic tower  
 16. Add more towers(Cannon, Electric, Flame Thrower, Laser, Machine Gun, and Support)  
