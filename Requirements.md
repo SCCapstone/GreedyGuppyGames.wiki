@@ -34,7 +34,7 @@
 3.2 Make towers track enemies  
 3.3 Make towers fire projectiles at enemies  
 3.4 Upgrades for basic tower  
-3.5 Add more towers(Cannon, Electric, Flame Thrower, Laser, Machine Gun, and Support) 
+3.5 Add more towers(Cannon, Electric, Flame Thrower, Laser, Machine Gun, and Support)  
 3.6 User can upgrade towers   
 3.7 User can unlock towers 
  
