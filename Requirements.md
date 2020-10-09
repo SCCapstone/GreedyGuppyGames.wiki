@@ -12,7 +12,7 @@
 11. Users can place towers
 12. User can buy towers 
 13. Add UI elements (money, round, lives, place to buy towers)
-14. Users can select towers, see DI [4.5](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Play-Area-tower-selected-on-left)  
+14. Users can select towers  
 15. Upgrades for basic tower  
 16. Add more towers(Cannon, Electric, Flame Thrower, Laser, Machine Gun, and Support)  
 17. Add more enemies(Mamas, Scorps, Beetles, Drones, and Carriers)    
