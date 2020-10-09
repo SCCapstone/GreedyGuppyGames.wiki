@@ -52,7 +52,7 @@
 7.2 User can buy towers  
 7.3 Add UI elements (money, round, lives, place to buy towers)  
 7.4 Users can select towers, see DI [4.5](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Play-Area-tower-selected-on-left)  
-7.5 Users can pause the game   
+7.5 Users can pause the game, see DI [4.7](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Pause-Screen)  
 7.6 Users can close the game  
 
  
