@@ -7,7 +7,7 @@
 6. Make towers shoot projectiles at enemies  
 7. Enemies spawn in waves   
 8. Enemies can die when their health is depleted  
-9. User's base is attacked by enemies if they reach the base
+9. User's base loses health when enemies reach the base  
 10. User's base can be destroyed by enemies when health is depleted  
 11. Users can place towers
 12. User can buy towers 
@@ -26,7 +26,7 @@
 ## 2 Enemy
 2.1 Implement an enemy(Grub), see DI [2.1](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Grubs-and-Mamas)    
 2.2 Make the enemies move along a path towards user's base  
-2.3 User's base is attacked by enemies if they reach the base  
+2.3 User's base loses health when enemies reach the base  
 2.4 Enemies spawn in waves  
 2.5 Enemies can die when their health is depleted  
 2.6 Add more enemies(Mamas, Scorps, Beetles, Drones, and Carriers)  
