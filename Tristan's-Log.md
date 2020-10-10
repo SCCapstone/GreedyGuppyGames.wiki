@@ -1,5 +1,9 @@
-# Week of 9/26/20 - 10/2/20:
+# Week of 10/03/20 - 10/09/20:
+* Completed Research milestone
+
+# Week of 9/26/20 - 10/02/20:
 * Continued work on Research milestone
+
 # Week of 9/19/2020 - 9/25/2020:
 * Began working on Research milestone
 * Created Achievements and Dialogue design wireframe
