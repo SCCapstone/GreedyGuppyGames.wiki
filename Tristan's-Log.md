@@ -1,6 +1,6 @@
 # Week of 10/03/20 - 10/09/20:
 * Completed Research milestone
-[Link to persona repo heree](https://github.com/SCCapstone/m3-tlw98)
+[Link to personal repo here](https://github.com/SCCapstone/m3-tlw98)
 
 # Week of 9/26/20 - 10/02/20:
 * Continued work on Research milestone
