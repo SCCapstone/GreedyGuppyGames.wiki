@@ -75,3 +75,4 @@ Link to personal repo [here](https://github.com/SCCapstone/m3-SllimRevilo)
 * I added the rest of the functionality for the game demo for the research task
 ## 10/11/2020
 * I created the video for the research milestone [here](https://www.youtube.com/watch?v=t-mYB80GraQ)
+# 10/12/2020 - 10/18/2020
