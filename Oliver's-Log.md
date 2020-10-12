@@ -1,3 +1,4 @@
+Link to personal repo [here](https://github.com/SCCapstone/m3-SllimRevilo)
 # Start - 9/6/2020
 ## 8/19/2020
 * I recruited members to form our group
@@ -70,3 +71,7 @@
 ## 10/7/2020
 * I added the cannon tower functionality to my personal repo
 * I added a shop and UI functionality
+## 10/9/2020
+* I added the rest of the functionality for the game demo for the research task
+## 10/11/2020
+* I created the video for the research milestone [here](https://www.youtube.com/watch?v=t-mYB80GraQ)
