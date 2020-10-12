@@ -22,4 +22,5 @@ Working on my personal version for the research milestone and continuing unity r
 
 **Week of 10/4 :**
 Finishing the research milestone adding game over to my personal version as well as uploading it to the github pages. The specific challenge for this week was making my code easier to change values in so that it'll be easier in the future to balance the game and allow for more enemies and more turrets.
+Personal Repo:https://github.com/SCCapstone/m3-ckelbe
  
