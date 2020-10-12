@@ -1,3 +1,5 @@
+personal repo: https://github.com/SCCapstone/m3-unit220 
+
 ### Sep 6, 2020:
 
 I added my picture and information to the About Us page, made a custom sidebar for the wiki, and updated the home page with links to other pages. I also watched the design process lecture and created a user persona with 4 stories. Then, I followed along with the first episode of a Unity tutorial for making 3D tower defense games. Lastly, during our team meeting, I collected everybody's personas and organized them onto the wiki. 
@@ -20,4 +22,4 @@ This week I added an economy to my game where enemies give money when killed and
 
 ### Oct 11, 2020:
 
-Tweaked minor elements of the game such as lowering starting money, increasing wave timers, and adding collision to the static props so that you cannot build on them. I then created builds of the game for both windows and browsers (chrome, firefox, edge, and opera). Lastly, I created a video of my demo for the research milestone. 
+Tweaked minor elements of the game such as lowering starting money, increasing wave timers, and adding collision to the static props so that you cannot build on them. I then created builds of the game for both windows and browsers (chrome, firefox, edge, and opera). Lastly, I created a video of my demo for the research milestone. The repo for the research project can be found here https://github.com/SCCapstone/m3-unit220
