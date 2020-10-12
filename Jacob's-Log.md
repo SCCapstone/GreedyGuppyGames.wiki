@@ -1,3 +1,4 @@
+# [Personal Repo](https://github.com/SCCapstone/m3-Zark247)
 # Week of 10/11/2020 - 10/17/2020
 * ...
 
