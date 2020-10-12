@@ -19,4 +19,7 @@ Displayed enemy assets purchased on unity store and begin editing them with the 
 
 **Week of 9/27 :**
 Working on my personal version for the research milestone and continuing unity research.
+
+**Week of 10/4 :**
+Finishing the research milestone adding game over to my personal version as well as uploading it to the github pages. The specific challenge for this week was making my code easier to change values in so that it'll be easier in the future to balance the game and allow for more enemies and more turrets.
  
