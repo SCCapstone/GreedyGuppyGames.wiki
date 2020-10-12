@@ -16,7 +16,8 @@
 15. Upgrades for basic tower  
 16. Add more towers(Cannon, Electric, Flame Thrower, Laser, Machine Gun, and Support)  
 17. Add more enemies(Mamas, Scorps, Beetles, Drones, and Carriers)    
-18. Play a level  
+18. Create SFX for towers and bullets
+19. Create installable release
 ## 1 Map
 1.1 Creation a basic map  
 1.2 User's base can be destroyed by enemies when health is depleted  
@@ -37,8 +38,9 @@
 3.3 Make towers fire projectiles at enemies  
 3.4 Upgrades for basic tower  
 3.5 Add more towers(Cannon, Electric, Flame Thrower, Laser, Machine Gun, and Support)  
-3.6 User can upgrade towers   
-3.7 User can unlock towers 
+3.6 Create SFX for towers and bullets   
+3.7 User can upgrade towers   
+3.8 User can unlock towers 
  
 ## 4 Round
 4.1 User can play rounds of a level  
@@ -62,5 +64,6 @@
 ## 9 Camera  
 9.1 Add camera isolation on towers  
 ## 10 End
-10.1 Play a level  
-10.2 Add voice overs to dialogue
+10.1 Create installable release  
+10.2 Play a level  
+10.3 Add voice overs to dialogue
