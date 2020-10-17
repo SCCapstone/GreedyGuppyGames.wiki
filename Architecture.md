@@ -8,7 +8,7 @@ Open image and zoom in to see fine details.
 
 ### Welcome
 
-Players are met by this screen when they load the game. There are 4 buttons and one link. When a player click/selects the Play button the Level Select screen will load. If the player instead selects the Quit button, the game will close. The Settings button will load the Settings screen and the Achievements button will load the Achievements screen. The link at the bottom of the Welcome screen will take the player to our Github Wiki page.
+Within the red bounding box is the play and quit button. Players are met by this screen when they load the game. Clicking the play button will take them to the level select screen while clicking the quit button will exit the game. 
 
 ![](https://user-images.githubusercontent.com/36121183/96352496-9588b980-1091-11eb-9305-14accb37010d.png)
 
