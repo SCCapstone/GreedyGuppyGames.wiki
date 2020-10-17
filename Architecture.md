@@ -46,6 +46,6 @@ Within the red bounding box contains the settings for the game, the overall game
 
 ### Dialogue Screen
 
-Dialogue would happen at the beginning and/or end of a level, most UI elements will be removed. An image representing the speaker will be displayed on the bottom left corner of the screen. A dialogue box with their name and what they are saying will be displayed across the bottom of the screen next to their image. The dialogue view here is within the red bounding box.
+Within the red bounding box is the dialogue view. Dialogue would happen at the beginning and/or end of a level, most UI elements will be removed. An image representing the speaker will be displayed on the bottom left corner of the screen. A dialogue box with their name and what they are saying will be displayed across the bottom of the screen next to their image. 
 
 ![](https://user-images.githubusercontent.com/36121183/96352481-6b36fc00-1091-11eb-8e3f-8165e8ef37fd.png)
