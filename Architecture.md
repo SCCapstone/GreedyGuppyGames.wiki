@@ -14,7 +14,7 @@ The level select can be found here
 
 ![](https://user-images.githubusercontent.com/69769204/94309976-e865ca00-ff46-11ea-8614-260b05e9bd99.png)
 
-### Side Menu
+### Play Screen
 
 The side menu can be found here
 
