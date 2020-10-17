@@ -16,13 +16,13 @@ Players are met by this screen when they load the game. There are 4 buttons and 
 
 ### Level Select
 
-The Level select screen displays the levels that are available or locked to the player. There is a button(right facing arrow) to move to the next page with more levels. When a player selects a level, a preview of the map will load. The House button returns the player to the Welcome screen. The cog/gear button will load the Settings screen. The Trophy button will load the achievements screen.
+Within the red bounding box is the levels to be selected for play. The Level select screen displays the levels that are available or locked to the player. Within the green corner bounding boxes is the home button (top left), the settings/cog/gear button (bottom left), and the trophy/achievement button (bottom right). The house button returns the player to the Welcome screen. The cog/gear button will load the settings screen. The trophy button will load the achievements screen.
 
 ![](https://user-images.githubusercontent.com/36121183/96352417-f82d8580-1090-11eb-9b23-70cd8013ce72.png)
 
 ### Play Screen
 
-The Play button starts the round, it changes to a fast forward button when the round starts and then reverts back to the Play button at the end of a round. The Settings button is the pause/settings menu in game(Player can also hit esc key to bring up the pause/settings menu). At the top of the screen the current round will be displayed. The heart is the total life left, the dollars is the amount of money the player has. The ribbon across the bottom of the screen will allow the player to select towers. The towers are all clickable(green if available, red if not available), if the player has enough money to buy them the player can place them on the map in an available location(shown as the highlighted blue box in the center of the play area). The images of towers will be an image of the specific tower but it will not have a background once we set it up in the game.
+Within the red bounding box at the bottom of the screen is the turret selection and play button, as well as a settings button. The Play button starts the round, it changes to a fast forward button when the round starts and then reverts back to the Play button at the end of a round. The Settings button is the pause/settings menu in game(Player can also hit esc key to bring up the pause/settings menu). The ribbon across the bottom of the screen will allow the player to select towers. The towers are all clickable(green if available, red if not available), if the player has enough money to buy them the player can place them on the map in an available location(shown as the highlighted blue box in the center of the play area). The images of towers will be an image of the specific tower but it will not have a background once we set it up in the game. Within the green bounding box at the top of the screen is the player stats view. Here is where the number of lives, the amount of money, and the round number is displayed to the player.
 ![](https://user-images.githubusercontent.com/36121183/96352435-1b583500-1091-11eb-8411-0e2d92af602c.png)
 
 ### Pause Menu
