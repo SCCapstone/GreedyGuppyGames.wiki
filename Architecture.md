@@ -1,5 +1,7 @@
 ## Models:
 
+Open image and zoom in to see fine details.
+
 ![](https://user-images.githubusercontent.com/36121183/96352526-d1bc1a00-1091-11eb-94a6-45fa2a26dc67.png)
 
 ## Views:
@@ -9,6 +11,8 @@
 The welcome can be found here
 
 ![](https://user-images.githubusercontent.com/36121183/96352496-9588b980-1091-11eb-9305-14accb37010d.png)
+
+
 
 ### Level Select
 
