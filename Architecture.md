@@ -6,7 +6,7 @@
 
 The welcome can be found here
 
-![](https://user-images.githubusercontent.com/69769204/94309989-e996f700-ff46-11ea-9696-506a2fa1cbbb.png)
+![](https://user-images.githubusercontent.com/36121183/96352496-9588b980-1091-11eb-9305-14accb37010d.png)
 
 ### Level Select
 
