@@ -23,3 +23,7 @@ This week I added an economy to my game where enemies give money when killed and
 ### Oct 11, 2020:
 
 Tweaked minor elements of the game such as lowering starting money, increasing wave timers, and adding collision to the static props so that you cannot build on them. I then created builds of the game for both windows and browsers (chrome, firefox, edge, and opera). Lastly, I created a video of my demo for the research milestone. The repo for the research project can be found here https://github.com/SCCapstone/m3-unit220
+
+### Oct 18, 2020:
+
+I helped organize how our code will look by helping with the architecture milestone. 
