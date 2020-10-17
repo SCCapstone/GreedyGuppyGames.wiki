@@ -17,7 +17,7 @@ Open image and zoom in to see fine details.
 ### Enemy
 ### Waypoint
 ### WaveSpawner
-###BuildManager
+### BuildManager
 
 ## Views:
 
