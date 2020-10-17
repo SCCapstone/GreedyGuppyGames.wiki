@@ -12,19 +12,19 @@ The welcome can be found here
 
 The level select can be found here
 
-![](https://user-images.githubusercontent.com/69769204/94309976-e865ca00-ff46-11ea-8614-260b05e9bd99.png)
+![](https://user-images.githubusercontent.com/36121183/96352417-f82d8580-1090-11eb-9b23-70cd8013ce72.png)
 
 ### Play Screen
 
 The side menu can be found here
 
-![](https://user-images.githubusercontent.com/69769204/94309980-e8fe6080-ff46-11ea-80eb-d5488be8840c.png)
+![](https://user-images.githubusercontent.com/36121183/96352435-1b583500-1091-11eb-8411-0e2d92af602c.png)
 
 ### Pause Menu
 
 The pause menu can be found here 
 
-![](https://user-images.githubusercontent.com/69769204/94309977-e865ca00-ff46-11ea-99eb-d4eaed971a9c.png)
+![](https://user-images.githubusercontent.com/36121183/96352434-18f5db00-1091-11eb-90f3-232f0196a63f.png)
 
 ### Achievement Menu
 
