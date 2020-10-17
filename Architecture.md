@@ -30,7 +30,7 @@ The pause menu can be found here
 
 The achievement menu can be found here
 
-![](https://user-images.githubusercontent.com/47677672/94313847-75ac1d00-ff4d-11ea-9ff4-0c0dad78dab7.png)
+![](https://user-images.githubusercontent.com/36121183/96352439-2743f700-1091-11eb-8dd6-820ebde44abe.png)
 
 ### Settings Menu
 
