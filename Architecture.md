@@ -1,4 +1,4 @@
-## Models:
+# Models:
 
 Open image and zoom in to see fine details.
 
@@ -19,7 +19,7 @@ Open image and zoom in to see fine details.
 ### WaveSpawner
 ### BuildManager
 
-## Views:
+# Views:
 
 ### Welcome
 
