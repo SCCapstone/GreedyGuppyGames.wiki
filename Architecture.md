@@ -27,24 +27,24 @@ The Play button starts the round, it changes to a fast forward button when the r
 
 ### Pause Menu
 
-The game is paused with the option to go back home or restart the match, it can be unpaused by clicking the X button or pressing esc key.
+Within the red bounding box contains the pause menu  view for the game, the overall game sound, game music, and a button to erase the save would be located within this view, as well as the ability to go to the home menu.
 
 ![](https://user-images.githubusercontent.com/36121183/96352434-18f5db00-1091-11eb-90f3-232f0196a63f.png)
 
 ### Achievement Menu
 
-Achievements show requirements when hovered over. Icons would be grayed out when not achieved and will display when achieved.
+Within the red bounding box contains the achievements view, when hovered over it will show the requirements for said achievement. If the achievement has not been achieved then the box will be greyed out.
 
 ![](https://user-images.githubusercontent.com/36121183/96352439-2743f700-1091-11eb-8dd6-820ebde44abe.png)
 
 ### Settings Menu
 
-Here players can control the volume of the game and music. Players can also delete their save file if they want to start the game from the beginning.
+Within the red bounding box contains the settings for the game, the overall game sound, game music, and a button to erase the save would be located within this view.
 
 ![](https://user-images.githubusercontent.com/36121183/96352473-61ad9400-1091-11eb-8e9d-03f3e2a44b61.png)
 
 ### Dialogue Screen
 
-Dialogue would happen at the beginning and/or end of a level, most UI elements will be removed. An image representing the speaker will be displayed on the bottom left corner of the screen. A dialogue box with their name and what they are saying will be displayed across the bottom of the screen next to their image. 
+Dialogue would happen at the beginning and/or end of a level, most UI elements will be removed. An image representing the speaker will be displayed on the bottom left corner of the screen. A dialogue box with their name and what they are saying will be displayed across the bottom of the screen next to their image. The dialogue view here is within the red bounding box.
 
 ![](https://user-images.githubusercontent.com/36121183/96352481-6b36fc00-1091-11eb-8e3f-8165e8ef37fd.png)
