@@ -4,18 +4,28 @@
 
 Welcome
 
-The welcome screen can be found [here](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Welcome-Screen)
+The welcome can be found [here](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Welcome-Screen)
 
 Level Select
 
+The level select can be found [here](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Level-Select)
+
 Play Area
-Top Menu
-Bottom Menu
+
+The play area can be found [here](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Play-Area)
+
 Side Menu
+
+The side menu can be found [here](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Play-Area-tower-selected-on-left)
+
 Pause Menu
 
-Scene
+The pause menu can be found [here](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Pause-Screen)
 
 Achievement Menu
 
+The achievement menu can be found [here](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Achievements)
+
 Settings Menu
+
+The settings menu can be found [here](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Settings)
