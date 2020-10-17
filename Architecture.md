@@ -1,5 +1,5 @@
-# Models:
-## UML Diagram
+## Models:
+
 ![](https://user-images.githubusercontent.com/36121183/96352526-d1bc1a00-1091-11eb-94a6-45fa2a26dc67.png)
 
 ## Views:
