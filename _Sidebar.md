@@ -6,6 +6,7 @@
 * [Milestones](https://github.com/SCCapstone/GreedyGuppyGames/milestones?direction=asc&sort=due_date&state=open)
 * [Design](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design)
 * [Requirements](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Requirements)
+* [Architecture](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Architecture)
 ### Logs
 * [Bennett's Log](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Bennett's-Log)
 * [Chris' Log](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Chris'-Log)
