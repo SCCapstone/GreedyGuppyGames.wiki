@@ -29,3 +29,7 @@ The achievement menu can be found [here.](https://github.com/SCCapstone/GreedyGu
 Settings Menu
 
 The settings menu can be found [here.](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Settings)
+
+Dialogue Screen
+
+The dialogue screen can be found [here.](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Scene-Example)
