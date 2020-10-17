@@ -32,4 +32,4 @@ The settings menu can be found [here.](https://github.com/SCCapstone/GreedyGuppy
 
 Dialogue Screen
 
-The dialogue screen can be found [here.](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Scene-Example)
+The dialogue screen can be found ![](https://user-images.githubusercontent.com/47677672/94314529-a93b7700-ff4e-11ea-8503-2f0ef32428eb.png)
