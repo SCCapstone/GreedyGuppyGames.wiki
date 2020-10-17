@@ -7,8 +7,11 @@ Open image and zoom in to see fine details.
 ### MoneyUI
 Handles displaying the player’s money on screen by pulling the value from PlayerStats.
 ### LivesUI
+Handles displaying the player’s lives on screen by pulling the value from PlayerStats.
 ### PlayerStats
+Holds the amount of money the player has and the amount of lives they have. Holds initialization amounts for both as well.
 ### Node
+Provides a place to place turrets on the map. When you try to buy a turret it will change the color of nodes when you hover them based on if you can place a turret there or not. When you click on a node it will build a turret if it is able to. 
 ### GameOver
 ### GameManager
 ### TurretBluePrint
