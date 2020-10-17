@@ -13,16 +13,25 @@ Holds the amount of money the player has and the amount of lives they have. Hold
 ### Node
 Provides a place to place turrets on the map. When you try to buy a turret it will change the color of nodes when you hover them based on if you can place a turret there or not. When you click on a node it will build a turret if it is able to. 
 ### GameOver
+Handles what happens when the GameManager decides the game is over. Pulls the amount of rounds survived from PlayerStats and displays it on screen. Also creates two buttons, one for retrying the level, one for returning to the menu.
 ### GameManager
+Maintains the state of the game as either running or ended via the gameEnded boolean. Lets the game run as long as gameEnded is false and then calls GameOver once it becomes true (normally through a player’s lives = 0). This also controls the music of the game and what sound is played when the game is won or lost.
 ### TurretBluePrint
+Holds a price and the prefab for a turret. Also holds the upgrades for the prefabs and the cost of these in separate int’s.
 ### Shop
+Controls the menu where players purchase turrets from. Has buttons for each type of turret and calls the buildManager to handle building when the player decides to buy.
 ### Turret
+The base turret class that handles setting the base stats for each turret, targeting, and shooting. There are seven different types of turret objects that then modify these stats for their needs. Stats include, range, bullet type, fire rate, damage/damage over time, slow applied to targets, VFX, rotation speed, and sounds.
 ### Bullet
+It is the projectile that the turrets use to attack the enemies. They can have different movespeeds, effects, sounds, damage values, and secondary damages based on its values. The bullet can damage an enemy when it hits it and from a secondary effect after the bullet hits. Bullets can update based on the position of their targets and hit when they are in the enemy’s box collider.
 ### Enemy
+Contains the six different types of enemies: Grubs, Mama, Scorps, Beetles, Drones and Carriers. These enemies move through the stage based on the waypoints that are tracked and have various stats like speed health and a boolean that tracks if it is alive. The wave spawner is connected and places the enemies on the map. The enemy moves throughout the stage taking damage from turrets and damages the player when reaching the end of the map. They also all have a death sound. 
 ### Waypoint
+The waypoint is a set of coordinates on the map that are tracked by the enemy and controls the movement of the enemy through the map and guides the enemies to the end of the map causing the enemy to die.
 ### WaveSpawner
+The wavespawner is in charge of placing the enemy in a specific coordinate called spawnPoint and spawns an increasingly larger number of enemies based on the waveIndex which is related to the round number from PlayerStats. The “waves” attribute is controlled by a Map that contains the enemy and amount that are spawned offset by a small position change that allows the enemies to come out spaced apart.  The waveCountDownText controls the amount of time before the next wave starts. The SpawnWave() function has a coroutine that increases the rounds and calls SpawnEnemy with the offset that was mentioned earlier.
 ### BuildManager
-
+The script that controls how things are built. Houses GameObject prefab corresponding to each turret. When the player tries to build a turret this is where it is checked if they have enough money, where it subtracts from their money, and where the process of placing the turret happens. UpgradeTurret starts the process of upgrading the turret and is connected to the upgrade process in TurretBlueprint Also controls the sound that is played when the player places a turret.
 # Views:
 
 ### Welcome
