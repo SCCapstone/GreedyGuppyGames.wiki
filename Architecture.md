@@ -4,6 +4,8 @@
 
 Welcome
 
+The welcome screen can be found [here](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design#Welcome-Screen)
+
 Level Select
 
 Play Area
