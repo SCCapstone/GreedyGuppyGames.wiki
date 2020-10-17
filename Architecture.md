@@ -36,10 +36,10 @@ The achievement menu can be found here
 
 The settings menu can be found here
 
-![](https://user-images.githubusercontent.com/47677672/94344578-63ce8680-ffee-11ea-8307-3e191c2aa24b.png)
+![](https://user-images.githubusercontent.com/36121183/96352473-61ad9400-1091-11eb-8e9d-03f3e2a44b61.png)
 
 ### Dialogue Screen
 
 The dialogue screen can be found here 
 
-![](https://user-images.githubusercontent.com/47677672/94314529-a93b7700-ff4e-11ea-8503-2f0ef32428eb.png)
+![](https://user-images.githubusercontent.com/36121183/96352481-6b36fc00-1091-11eb-8e3f-8165e8ef37fd.png)
