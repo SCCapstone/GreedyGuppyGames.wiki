@@ -76,3 +76,7 @@ Link to personal repo [here](https://github.com/SCCapstone/m3-SllimRevilo)
 ## 10/11/2020
 * I created the video for the research milestone [here](https://www.youtube.com/watch?v=t-mYB80GraQ)
 # 10/12/2020 - 10/18/2020
+## 10/16/2020
+* I worked on creating the UML diagrams for the architecture milestone with ideas we knew we needed from our own repos
+## 10/17/2020
+* I brainstormed ideas for the UML diagrams that we will need in the future
