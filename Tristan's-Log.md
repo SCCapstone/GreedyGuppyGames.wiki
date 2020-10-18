@@ -1,3 +1,6 @@
+# Week of 10/10/20 - 10/16/20:
+* Added in descriptions for the views for the architecture milestone.
+
 # Week of 10/03/20 - 10/09/20:
 * Completed Research milestone
 [Link to personal repo here](https://github.com/SCCapstone/m3-tlw98)
