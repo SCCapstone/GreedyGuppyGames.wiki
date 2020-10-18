@@ -2,10 +2,10 @@
 
 Open image and zoom in to see fine details.
 
-![](https://user-images.githubusercontent.com/36121183/96352526-d1bc1a00-1091-11eb-94a6-45fa2a26dc67.png)
+![](https://user-images.githubusercontent.com/27519133/96385121-d18a5000-115f-11eb-927d-73243de555e7.png)
 
 ### MoneyUI
-Handles displaying the player’s money on screen by pulling the value from PlayerStats.
+Handles displaying the player’s money on-screen by pulling the value from PlayerStats.
 ### LivesUI
 Handles displaying the player’s lives on screen by pulling the value from PlayerStats.
 ### PlayerStats
@@ -44,7 +44,7 @@ Within the red bounding box is the play and quit button. Players are met by this
 
 ### Level Select
 
-Within the red bounding box is the levels to be selected for play. The Level select screen displays the levels that are available or locked to the player. Within the green corner bounding boxes is the home button (top left), the settings/cog/gear button (bottom left), and the trophy/achievement button (bottom right). The house button returns the player to the Welcome screen. The cog/gear button will load the settings screen. The trophy button will load the achievements screen.
+Within the red bounding box is the levels to be selected for play. The Level Select screen displays the levels that are available or locked to the player. Within the green corner bounding boxes is the home button (top left), the settings/cog/gear button (bottom left), and the trophy/achievement button (bottom right). The house button returns the player to the Welcome screen. The cog/gear button will load the settings screen. The trophy button will load the achievements screen.
 
 ![](https://user-images.githubusercontent.com/36121183/96352417-f82d8580-1090-11eb-9b23-70cd8013ce72.png)
 
@@ -56,7 +56,7 @@ Within the red bounding box at the bottom of the screen is the turret selection 
 
 ### Pause Menu
 
-Within the red bounding box contains the pause menu  view for the game, the overall game sound, game music, and a button to erase the save would be located within this view, as well as the ability to go to the home menu.
+Within the red bounding box contains the pause menu view for the game, the overall game sound, game music, and a button to erase the save would be located within this view, as well as the ability to go to the home menu.
 
 ![](https://user-images.githubusercontent.com/36121183/96352434-18f5db00-1091-11eb-90f3-232f0196a63f.png)
 
