@@ -1,3 +1,6 @@
+# Week of 10/17/20 - 10/23/20:
+* Setup my own branch for the project and familiarized myself with github merge conflicts and pull requests.
+
 # Week of 10/10/20 - 10/16/20:
 * Added in descriptions for the views for the architecture milestone.
 
