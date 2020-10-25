@@ -80,3 +80,12 @@ Link to personal repo [here](https://github.com/SCCapstone/m3-SllimRevilo)
 * I worked on creating the UML diagrams for the architecture milestone with ideas we knew we needed from our own repos
 ## 10/17/2020
 * I brainstormed ideas for the UML diagrams that we will need in the future
+# 10/19/2020 - 10/25/2020
+## 10/23/2020
+* I found a .gitignore file for use with Unity for our project
+* I cleaned some of the files from the project since we were using files from Bennet's personal repo
+* I switched out the tower models in the file for ones we decided we would use for the project
+## 10/24/2020
+* I fixed our preexisting code according to our linter
+* I fixed an error with the nodes throwing an error when hovered when the MyNode script was unchecked
+# 10/26/2020 - 11/01/2020
