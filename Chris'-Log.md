@@ -26,4 +26,6 @@ Personal Repo:https://github.com/SCCapstone/m3-ckelbe
 
 **Week of 10/11 :**
 Worked on adding the enemy assets and making them look good in my personal version as well as work on writing the descriptions for some of the classes shown in the UML diagram on the requirements milestone
- 
+
+**Week of 10/18 :**
+ Sorted some of the merge errors when moving the code all to GitHub to collaborate, continue working on making the enemy assets work and look good within the game. Fixed my GitHub profile.
