@@ -1,6 +1,8 @@
 # [Personal Repo](https://github.com/SCCapstone/m3-Zark247)
-# Week of 10/18/2020 - 10/24/2020
+# Week of 10/25/2020 - 10/31/2020
 * ...
+# Week of 10/18/2020 - 10/24/2020
+* Worked on the repo with team mates for source control milestone.
 # Week of 10/11/2020 - 10/17/2020
 * Finished personal project for Research milestone.
 * Worked with team on the Architecture UML.
