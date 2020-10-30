@@ -1,6 +1,6 @@
 Unity  
 GitHub  
-[SkyBox](https://assetstore.unity.com/packages/2d/textures-materials/sky/starfield-skybox-92717)  
+[SkyBox](https://assetstore.unity.com/packages/2d/textures-materials/sky/starfield-skybox-92717) Extension Asset License  
 [props2](https://assetstore.unity.com/packages/3d/environments/sci-fi/sci-fi-styled-modular-pack-82913) Extension Asset License  
 [props](https://assetstore.unity.com/packages/3d/environments/sci-fi/snaps-prototype-sci-fi-industrial-136759) Extension Asset License
 The tower models came from [u/QuaterniusDev](https://www.reddit.com/user/QuaterniusDev/) on Reddit and his website can be found [here](http://quaternius.com/).
