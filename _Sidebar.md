@@ -7,6 +7,7 @@
 * [Design](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Design)
 * [Requirements](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Requirements)
 * [Architecture](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Architecture)
+* [Ethical Issues](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Ethical-Issues)
 ### Logs
 * [Bennett's Log](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Bennett's-Log)
 * [Chris' Log](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Chris'-Log)
