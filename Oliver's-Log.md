@@ -88,4 +88,6 @@ Link to personal repo [here](https://github.com/SCCapstone/m3-SllimRevilo)
 ## 10/24/2020
 * I fixed our preexisting code according to our linter
 * I fixed an error with the nodes throwing an error when hovered when the MyNode script was unchecked
-# 10/26/2020 - 11/01/2020
+# 10/26/2020 - 11/01/2020 
+# 10/30/2020
+* I helped create the legal wiki page for our project
