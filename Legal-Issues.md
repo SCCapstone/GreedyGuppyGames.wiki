@@ -1,3 +1,4 @@
+Our software is not violating any of the following licensing agreements.  
 Unity  [terms of service](https://unity3d.com/legal/terms-of-service)  
 GitHub  [terms of service](https://docs.github.com/en/free-pro-team@latest/github/site-policy/github-terms-of-service)  
 [SkyBox](https://assetstore.unity.com/packages/2d/textures-materials/sky/starfield-skybox-92717) Extension Asset License  
