@@ -1,4 +1,4 @@
-## Our software is not violating any of the following licensing agreements:
+**Our software is not violating any of the following licensing agreements:**
 ## Terms of Service:
 * GitHub [TOS](https://docs.github.com/en/free-pro-team@latest/github/site-policy/github-terms-of-service)
 * Unity [TOS](https://unity3d.com/legal/terms-of-service)
