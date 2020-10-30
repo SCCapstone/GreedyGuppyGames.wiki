@@ -10,6 +10,8 @@
 * [Requirements](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Requirements)
 * [Architecture](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Architecture)
 * [Ethical Issues](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Ethical-Issues)
+* [Legal Issues](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Legal-Issues)
+* [Security Issues](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Security-Issues)
 ### Logs
 * [Bennett's Log](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Bennett's-Log)
 * [Chris' Log](https://github.com/SCCapstone/GreedyGuppyGames/wiki/Chris'-Log)
