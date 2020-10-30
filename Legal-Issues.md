@@ -10,7 +10,7 @@
   * [Drones & Carriers](https://assetstore.unity.com/packages/3d/vehicles/space/alien-ships-pack-131137)
 * The skybox is from [PULSARBYTES](https://assetstore.unity.com/publishers/26166)
   * [SkyBox](https://assetstore.unity.com/packages/2d/textures-materials/sky/starfield-skybox-92717)
-* The props are from 
+* The props are from [Asset Store Originals](https://assetstore.unity.com/packages/3d/environments/sci-fi/sci-fi-styled-modular-pack-82913) and [karboosx](https://assetstore.unity.com/publishers/21807)
   * [Props](https://assetstore.unity.com/packages/3d/environments/sci-fi/snaps-prototype-sci-fi-industrial-136759)
   * [Props2](https://assetstore.unity.com/packages/3d/environments/sci-fi/sci-fi-styled-modular-pack-82913)
 ## Public Domain Dedication License:
