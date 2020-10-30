@@ -15,8 +15,8 @@
 ## Single Entity License: 
 #### We're a single organization so no issues here
 * The enemies are from [Meshtint Studio](https://assetstore.unity.com/publishers/3867) and from [Autarca](https://assetstore.unity.com/publishers/34336). The links to the packs we used specifically are:
-* [Mama's & Grubs](https://assetstore.unity.com/packages/3d/characters/creatures/polygonal-alien-magantis-120098)
-* [Scorps](https://assetstore.unity.com/packages/3d/characters/creatures/polygonal-alien-horror-120690)
+  * [Mama's & Grubs](https://assetstore.unity.com/packages/3d/characters/creatures/polygonal-alien-magantis-120098)
+  * [Scorps](https://assetstore.unity.com/packages/3d/characters/creatures/polygonal-alien-horror-120690)
 ## Creative Commons Attribution License:
 ### We need to credit the creator to use this content
 * Our music is from [TeknoAXE's Royalty Free Music](https://www.youtube.com/watch?v=P5EWJvK1vRY&feature=youtu.be) on YouTube
