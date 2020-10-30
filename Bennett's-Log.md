@@ -27,3 +27,11 @@ Tweaked minor elements of the game such as lowering starting money, increasing w
 ### Oct 18, 2020:
 
 I helped organize how our code will look by helping with the architecture milestone. 
+
+### Oct 25, 2020:
+
+Helped with the source control milestone and made sure I was on the same version of Unity as everyone else. Learned how to resolve a merge conflict on github, which I had previously never done. 
+
+### Nov 1, 2020:
+
+Met with the team during our regular time and discussed the Ethical, Legal, and Security Considerations milestone. Has been a busy week so not much else was done. 
