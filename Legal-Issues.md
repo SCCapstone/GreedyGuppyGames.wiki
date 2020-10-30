@@ -1,5 +1,6 @@
 **Our software is not violating any of the following licensing agreements:**
-## Terms of Service: The most notable here is the Unity TOS, but we aren't going to be making over 100k USD so no requirements of us there.
+## Terms of Service: 
+### The most notable here is the Unity TOS, but we aren't going to be making over 100k USD so no requirements of us there.
 * GitHub [TOS](https://docs.github.com/en/free-pro-team@latest/github/site-policy/github-terms-of-service)
 * Unity [TOS](https://unity3d.com/legal/terms-of-service)
 ## Extension Asset License: We all own a copy of the assets so no issues here.
