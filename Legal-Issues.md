@@ -5,11 +5,12 @@
 * Unity [TOS](https://unity3d.com/legal/terms-of-service)
 ## Extension Asset License: 
 #### We all own a copy of the assets so no issues here
-* [Beetles](https://assetstore.unity.com/packages/3d/characters/creatures/meshtint-free-polygonal-metalon-151383)
-* [Drones & Carriers](https://assetstore.unity.com/packages/3d/vehicles/space/alien-ships-pack-131137)
-* [SkyBox](https://assetstore.unity.com/packages/2d/textures-materials/sky/starfield-skybox-92717)
-* [Props](https://assetstore.unity.com/packages/3d/environments/sci-fi/snaps-prototype-sci-fi-industrial-136759)
-* [Props2](https://assetstore.unity.com/packages/3d/environments/sci-fi/sci-fi-styled-modular-pack-82913)
+* The enemies are from [Meshtint Studio](https://assetstore.unity.com/publishers/3867) and from [Autarca](https://assetstore.unity.com/publishers/34336).
+  * [Beetles](https://assetstore.unity.com/packages/3d/characters/creatures/meshtint-free-polygonal-metalon-151383)
+  * [Drones & Carriers](https://assetstore.unity.com/packages/3d/vehicles/space/alien-ships-pack-131137)
+  * [SkyBox](https://assetstore.unity.com/packages/2d/textures-materials/sky/starfield-skybox-92717)
+  * [Props](https://assetstore.unity.com/packages/3d/environments/sci-fi/snaps-prototype-sci-fi-industrial-136759)
+  * [Props2](https://assetstore.unity.com/packages/3d/environments/sci-fi/sci-fi-styled-modular-pack-82913)
 ## Public Domain Dedication License:
 * The tower models came from [u/QuaterniusDev](https://www.reddit.com/user/QuaterniusDev/) on Reddit and his website can be found [here](http://quaternius.com/).
 ## Single Entity License: 
