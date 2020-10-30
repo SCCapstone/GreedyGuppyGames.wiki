@@ -1,6 +1,6 @@
 **Our software is not violating any of the following licensing agreements:**
 ## Terms of Service: 
-#### The most notable here is the Unity TOS, but we aren't going to be making over 100k USD so no requirements of us there. Unity has access to our game for marketing uses (such as using at as an ad for UnityEngine but the actual game still belong to us.  
+#### The most notable here is the Unity TOS, but we aren't going to be making over 100k USD so no requirements of us there. Unity has access to our game for marketing uses (such as using it as an ad for UnityEngine but the actual game still belong to us.  
 * GitHub [TOS](https://docs.github.com/en/free-pro-team@latest/github/site-policy/github-terms-of-service)
 * Unity [TOS](https://unity3d.com/legal/terms-of-service)
 ## Extension Asset License: 
