@@ -34,4 +34,4 @@ Helped with the source control milestone and made sure I was on the same version
 
 ### Nov 1, 2020:
 
-Met with the team during our regular time and discussed the Ethical, Legal, and Security Considerations milestone. Has been a busy week so not much else was done. 
+Met with the team during our regular time and discussed the Ethical, Legal, and Security Considerations milestone. I wrote the Ethical concerns section of the wiki. 
