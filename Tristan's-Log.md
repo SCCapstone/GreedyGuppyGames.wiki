@@ -1,3 +1,6 @@
+# Week of 10/24/20 - 10/30/20:
+* Did some of the descriptions for the Legal wiki page for the Nov 1st milestone.
+
 # Week of 10/17/20 - 10/23/20:
 * Setup my own branch for the project and familiarized myself with github merge conflicts and pull requests.
 
