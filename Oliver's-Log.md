@@ -91,3 +91,7 @@ Link to personal repo [here](https://github.com/SCCapstone/m3-SllimRevilo)
 # 10/26/2020 - 11/01/2020 
 # 10/30/2020
 * I helped create the legal wiki page for our project
+# 10/31/2020
+* I added particle effects to the cannon explosions
+* I adjusted some statistics for the cannon
+* I shrunk the basic tower bullet to better match its model
