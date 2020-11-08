@@ -96,6 +96,7 @@ Link to personal repo [here](https://github.com/SCCapstone/m3-SllimRevilo)
 * I adjusted some statistics for the cannon
 * I shrunk the basic tower bullet to better match its model
 # 11/02/2020 - 11/08/2020
+## 11/07/2020
 * I added right click functionality to the game to allow for deselecting a tower buy
 * I edited node functionality so that when there is no turret ready to build the node will now change back to its normal color
 # 11/09/2020 - 11/15/2020
