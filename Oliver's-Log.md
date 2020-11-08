@@ -89,9 +89,13 @@ Link to personal repo [here](https://github.com/SCCapstone/m3-SllimRevilo)
 * I fixed our preexisting code according to our linter
 * I fixed an error with the nodes throwing an error when hovered when the MyNode script was unchecked
 # 10/26/2020 - 11/01/2020 
-# 10/30/2020
+## 10/30/2020
 * I helped create the legal wiki page for our project
-# 10/31/2020
+## 10/31/2020
 * I added particle effects to the cannon explosions
 * I adjusted some statistics for the cannon
 * I shrunk the basic tower bullet to better match its model
+# 11/02/2020 - 11/08/2020
+* I added right click functionality to the game to allow for deselecting a tower buy
+* I edited node functionality so that when there is no turret ready to build the node will now change back to its normal color
+# 11/09/2020 - 11/15/2020
