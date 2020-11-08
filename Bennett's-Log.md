@@ -35,3 +35,7 @@ Helped with the source control milestone and made sure I was on the same version
 ### Nov 1, 2020:
 
 Met with the team during our regular time and discussed the Ethical, Legal, and Security Considerations milestone. I wrote the Ethical concerns section of the wiki. 
+
+### Nov 8, 2020:
+
+Met with the team and got assigned to change the way bullets behave, adding dumbfire support. I added support for dumbfire and also found that to fully add this we also need to change the way we handle hit detection. I am now moving to work on that. 
