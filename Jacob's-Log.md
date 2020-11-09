@@ -1,6 +1,9 @@
 # [Personal Repo](https://github.com/SCCapstone/m3-Zark247)
-# Week of 11/01/2020 - 11/7/2020
+# Week of 11/08/2020 - 11/14/2020
 * ...
+
+# Week of 11/01/2020 - 11/07/2020
+* Discussed with team about the distribution of tasks to complete for the Proof of Concept milestone.
 
 # Week of 10/25/2020 - 10/31/2020
 * Worked on the repo with team mates for the Ethical, Legal, and Security Considerations milestone.
@@ -12,11 +15,11 @@
 * Finished personal project for Research milestone.
 * Worked with team on the Architecture UML.
 
-# Week of 10/4/2020 - 10/10/2020
+# Week of 10/04/2020 - 10/10/2020
 * Added more to the Requirements page.  
 * Started another project for the research milestone.  
 
-# Week of 9/27/2020 - 10/3/2020
+# Week of 9/27/2020 - 10/03/2020
 * Wrote a large portion of the requirements page.
 * Continued working on tower defense tutorial.
 
@@ -30,12 +33,12 @@
 * Finished mini game tutorial.
 * Worked on Balsamiq wireframe for design milestone.
 
-# Week of 9/6/2020 - 9/12/2020
+# Week of 9/06/2020 - 9/12/2020
 * Finished Unity 2D game tutorial.
 * Continued working on Unity 3D game tutorial.
 * Gathered assets for design milestone.
 
-# Week of 8/30/2020 - 9/5/2020
+# Week of 8/30/2020 - 9/05/2020
 * Continued on Unity 2D game tutorial.
 * Started working on Unity 3D game tutorial.
 * Watched design process, team work, github issues videos.
