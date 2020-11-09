@@ -1,3 +1,6 @@
+# Week of 10/31/20 - 11/06/20:
+* Did nothing
+
 # Week of 10/24/20 - 10/30/20:
 * Did some of the descriptions for the Legal wiki page for the Nov 1st milestone.
 
