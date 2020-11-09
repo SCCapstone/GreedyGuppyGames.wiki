@@ -32,3 +32,6 @@ Worked on adding the enemy assets and making them look good in my personal versi
 
 **Week of 10/25 :**
 Fixed a merge error on the project and learned how to work with github collaboratively, finished up adding the Grub enemy to the version of the game we are all using and working on how enemies would work if there is more than one type.
+
+**Week of 11/1 :**
+Finished adding the turning code for the enemy grub that moves to face the waypoint that it is set to as well as adding the asset into the game.
