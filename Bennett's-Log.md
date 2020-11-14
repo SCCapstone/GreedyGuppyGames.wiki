@@ -39,3 +39,7 @@ Met with the team during our regular time and discussed the Ethical, Legal, and 
 ### Nov 8, 2020:
 
 Met with the team and got assigned to change the way bullets behave, adding dumbfire support. I added support for dumbfire and also found that to fully add this we also need to change the way we handle hit detection. I am now moving to work on that. 
+
+### Nov 15, 2020:
+
+Went to the team meeting and discussed a bug I was having in unity with the rest of the team (my towers are invisible, only on my machine). Made progress in troubleshooting the issue but it still isn't solved. I've also been working on hit detection more. I'm attempting to move all of our hit detection over to using colliders but it is proving awkward given our current code setup. I've got a structure that should *theoretically* work, but isn't. I've made a call out to the rest of the group for help on this one as I want to make sure something this fundamental is done correctly. 
