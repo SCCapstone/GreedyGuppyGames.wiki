@@ -1,3 +1,6 @@
+# Week of 10/07/20 - 11/13/20:
+* Began working on Machine gun tower
+
 # Week of 10/31/20 - 11/06/20:
 * Did nothing
 
