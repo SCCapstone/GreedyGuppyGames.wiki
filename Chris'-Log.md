@@ -28,10 +28,13 @@ Personal Repo:https://github.com/SCCapstone/m3-ckelbe
 Worked on adding the enemy assets and making them look good in my personal version as well as work on writing the descriptions for some of the classes shown in the UML diagram on the requirements milestone
 
 **Week of 10/18 :**
- Sorted some of the merge errors when moving the code all to GitHub to collaborate, continue working on making the enemy assets work and look good within the game. Fixed my GitHub profile.
+ Sorted some of the merge errors when moving the code all to GitHub to collaborate, continue working on making the enemy assets work, and look good within the game. Fixed my GitHub profile.
 
 **Week of 10/25 :**
-Fixed a merge error on the project and learned how to work with github collaboratively, finished up adding the Grub enemy to the version of the game we are all using and working on how enemies would work if there is more than one type.
+Fixed a merge error on the project and learned how to work with GitHub collaboratively, finished up adding the Grub enemy to the version of the game we are all using, and working on how enemies would work if there is more than one type.
 
 **Week of 11/1 :**
 Finished adding the turning code for the enemy grub that moves to face the waypoint that it is set to as well as adding the asset into the game.
+
+**Week of 11/8 :**
+Began working on the Mama enemy as well as adding the movement and death animations to the Grub enemy. In progress is the dynamic between Grub and Mama when the Mama enemy dies Grub or Grubs should come out of it.
