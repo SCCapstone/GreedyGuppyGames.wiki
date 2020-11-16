@@ -1,6 +1,9 @@
 # [Personal Repo](https://github.com/SCCapstone/m3-Zark247)
-# Week of 11/08/2020 - 11/14/2020
+# Week of 11/15/2020 - 11/21/2020
 * ...
+
+# Week of 11/08/2020 - 11/14/2020
+* Worked on wave spawning and audio for the towers.
 
 # Week of 11/01/2020 - 11/07/2020
 * Discussed with team about the distribution of tasks to complete for the Proof of Concept milestone.
