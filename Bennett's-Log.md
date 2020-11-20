@@ -43,3 +43,7 @@ Met with the team and got assigned to change the way bullets behave, adding dumb
 ### Nov 15, 2020:
 
 Went to the team meeting and discussed a bug I was having in unity with the rest of the team (my towers are invisible, only on my machine). Made progress in troubleshooting the issue but it still isn't solved. I've also been working on hit detection more. I've moved our bullet's hit detection over to using colliders as opposed to the previous distance-based system. This also means that bullets no longer fly through the map and into the void if they miss their target.
+
+### Nov 22, 2020:
+
+I fixed the cannon shot so it collides properly. I also made it so turrets will target the enemy closest to the end of the track. 
