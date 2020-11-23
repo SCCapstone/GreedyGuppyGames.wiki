@@ -38,3 +38,6 @@ Finished adding the turning code for the enemy grub that moves to face the waypo
 
 **Week of 11/8 :**
 Began working on the Mama enemy as well as adding the movement and death animations to the Grub enemy. In progress is the dynamic between Grub and Mama when the Mama enemy dies Grub or Grubs should come out of it.
+
+**Week of 11/15 :**
+Finished the mama enemy. Grub now spawns but an error where it goes to the wrong waypoint. The grub is now completely finished, I added the walking animation and it turns smoothly as well.
