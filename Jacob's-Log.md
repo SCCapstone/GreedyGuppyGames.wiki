@@ -1,6 +1,9 @@
 # [Personal Repo](https://github.com/SCCapstone/m3-Zark247)
-# Week of 11/22/2020 - 11/28/2020
+# Week of 11/29/2020 - 12/05/2020
 * ...
+
+# Week of 11/22/2020 - 11/28/2020
+* Finished wave spawning and audio for towers. Added audio to game so it was not so quiet between sound effects.
 
 # Week of 11/15/2020 - 11/21/2020
 * Worked on wave spawning, added in the spawning of the Mama enemy.
