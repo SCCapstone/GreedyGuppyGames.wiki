@@ -105,4 +105,27 @@ Link to personal repo [here](https://github.com/SCCapstone/m3-SllimRevilo)
 ##  11/14/2020
 * I added some of the new upgraded towers to the game
 * I added some new bullets for the upgraded towers to use
-# 11/16/2020 - 11/29/2020
+# 11/16/2020 - 11/22/2020
+## 11/20/2020
+* I added the rest of the models for upgraded basic towers
+# 11/23/2020 - 11/29/2020
+## 11/26/2020
+* I added functions for each tier of upgrade in the build manager
+* I added a delete tower function
+## 11/27/2020
+* I fixed an error with building the cannon tower most likely due to a merge error
+## 11/28/2020
+* I made the node color reflect that you cannot build on a node with a tower when hovered
+* I resized the machine gun to better match other towers
+* I cleaned up some debug calls that were not needed
+* I fixed some small merge bugs
+* I moved the buy functionality from the build manager to the node script for clarity in what the scripts do
+* I changed the upgrade functions into a single upgrade function after implementation changes with the UI
+## 11/29/2020
+* I added a tower selection UI and added the buttons to it
+* I fixed an error with the selected node color changing when it was not supposed to
+* I added description strings to the tower blueprints in order to be used for UI text
+* I made the upgrade buttons activate / deactivate when needed
+* I added upgrade descriptions for the basic towers
+* I added some headers to the inspector for some of the larger scripts
+* I added the upgrade descriptions to the buttons
