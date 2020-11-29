@@ -1,3 +1,6 @@
+# Week of 11/21/20 - 11/26/20:
+* Finished work on tower selection
+
 # Week of 11/14/20 - 11/20/20:
 * Finished machine gun tower
 * Began work on tower selection
