@@ -129,3 +129,5 @@ Link to personal repo [here](https://github.com/SCCapstone/m3-SllimRevilo)
 * I added upgrade descriptions for the basic towers
 * I added some headers to the inspector for some of the larger scripts
 * I added the upgrade descriptions to the buttons
+* I fixed a small bug with the mama's children walking to the wrong place
+* I added some basic sound effects to the upgraded towers that did not have them yet
