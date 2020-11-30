@@ -47,3 +47,7 @@ Went to the team meeting and discussed a bug I was having in unity with the rest
 ### Nov 22, 2020:
 
 I fixed the cannon shot so it collides properly. I also made it so turrets will target the enemy closest to the end of the track. 
+
+### Nov 22, 2020:
+
+I created and added sprites for all currently implemented towers. 
