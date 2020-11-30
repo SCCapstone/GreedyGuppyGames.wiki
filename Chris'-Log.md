@@ -41,3 +41,6 @@ Began working on the Mama enemy as well as adding the movement and death animati
 
 **Week of 11/15 :**
 Finished the mama enemy. Grub now spawns but an error where it goes to the wrong waypoint. The grub is now completely finished, I added the walking animation and it turns smoothly as well.
+
+**Week of 11/22 :**
+Added fixed death effect as well as working on the mama fix. Looking forward past the proof of concept as well as looking specifically at the particle effects in unity and how to make it more dynamic with multiple colors.
