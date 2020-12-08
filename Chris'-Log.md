@@ -44,3 +44,6 @@ Finished the mama enemy. Grub now spawns but an error where it goes to the wrong
 
 **Week of 11/22 :**
 Added fixed death effect as well as working on the mama fix. Looking forward past the proof of concept as well as looking specifically at the particle effects in unity and how to make it more dynamic with multiple colors.
+
+**Week of 11/29 :**
+Finished work on the death effect and fixing the mama, worked with the team on creating the PoC video for the final milestone.
