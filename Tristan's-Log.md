@@ -1,3 +1,6 @@
+# Week of 11/27/20 - 12/06/20:
+* Finished final video with team
+
 # Week of 11/21/20 - 11/26/20:
 * Finished work on tower selection
 
