@@ -1,3 +1,9 @@
+# Week of 12/14/20 - 12/20/20:
+* Did nothing
+
+# Week of 12/07/20 - 12/13/20:
+* Did nothing
+
 # Week of 11/27/20 - 12/06/20:
 * Finished final video with team
 
