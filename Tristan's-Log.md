@@ -1,3 +1,12 @@
+# Week of 01/04/21 - 01/10/21:
+* Did nothing
+
+# Week of 12/28/20 - 01/03/21:
+* Did nothing
+
+# Week of 12/21/20 - 12/27/20:
+* Did nothing
+
 # Week of 12/14/20 - 12/20/20:
 * Did nothing
 
