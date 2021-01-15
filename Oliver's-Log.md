@@ -131,8 +131,20 @@ Link to personal repo [here](https://github.com/SCCapstone/m3-SllimRevilo)
 * I added the upgrade descriptions to the buttons
 * I fixed a small bug with the mama's children walking to the wrong place
 * I added some basic sound effects to the upgraded towers that did not have them yet
-# 11/30/2020 - 
+# 11/30/2020 - 12/06/2020
+# 12/07/2020 - 12/13/2020
+# 12/14/2020 - 12/20/2020
 ## 12/18/2020
 * I added models for the Laser Towers
 * I added models for the Cannon Towers
 * I added models for the Electric Towers
+# 12/21/2020 - 12/27/2020
+# 12/28/2020 - 01/03/2021
+# 01/04/2021 - 01/10/2021
+## 01/08/2021
+* I added models for the Flamethrower Towers
+* I added models for the Support Towers
+* I added models for the Machine Gun Towers
+# 01/11/2021 - 01/17/2021
+## 01/14/2021
+* I added left and right upgrade UI functionality
