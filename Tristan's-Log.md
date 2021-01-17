@@ -1,3 +1,6 @@
+# Week of 01/11/21 - 01/17/21:
+* Began working on support tower
+
 # Week of 01/04/21 - 01/10/21:
 * Did nothing
 
