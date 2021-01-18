@@ -47,3 +47,8 @@ Added fixed death effect as well as working on the mama fix. Looking forward pas
 
 **Week of 11/29 :**
 Finished work on the death effect and fixing the mama, worked with the team on creating the PoC video for the final milestone.
+
+**Winter Break**
+
+**Week of 1/10 :**
+Refamiliarize with unity and begin looking over the new enemy additions and designs for the beta release
