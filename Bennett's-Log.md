@@ -51,3 +51,7 @@ I fixed the cannon shot so it collides properly. I also made it so turrets will 
 ### Nov 22, 2020:
 
 I created and added sprites for all currently implemented towers. 
+
+### Jan 17, 2021:
+
+Met with the team and help decide on what features we needed for beta. Was assigned to behavior and unit testing. 
