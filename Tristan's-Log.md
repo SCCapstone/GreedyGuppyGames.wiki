@@ -1,3 +1,6 @@
+# Week of 01/18/21 - 01/23/21:
+* Implemented support tower to tower detection
+
 # Week of 01/11/21 - 01/17/21:
 * Began working on support tower
 
