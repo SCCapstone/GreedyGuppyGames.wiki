@@ -148,3 +148,21 @@ Link to personal repo [here](https://github.com/SCCapstone/m3-SllimRevilo)
 # 01/11/2021 - 01/17/2021
 ## 01/14/2021
 * I added left and right upgrade UI functionality
+## 01/15/2021
+* I added some icons to use for the UI buttons
+# 01/18/2021 - 01/24/2021
+## 01/22/2021
+* I made/added sprites for all the towers and buttons for the shop bar
+* I found a new font for the game texts
+## 01/23/2021
+* I added some more button functionality for the shop buttons
+# 01/25/2021 - 01/31/2021
+## 01/25/2021
+* I added color changing for buttons based on ability to use, hover, and press
+* I continued to add more functionality to the buttons with hooking them up to more functions
+* I started the creation of the pause menu
+* I added a pause function
+* I added an unpause function
+* I fixed some issues with menus being open when they should not with the pause menu open
+* I changed some sprites to better match the overall look of the game
+
