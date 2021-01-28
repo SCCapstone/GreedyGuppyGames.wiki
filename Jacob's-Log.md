@@ -1,4 +1,17 @@
 # [Personal Repo](https://github.com/SCCapstone/m3-Zark247)
+# 01/24/2020 - 01/30/2021
+* ...
+
+# 01/17/2020 - 01/23/2021
+* Began work on testing.
+* Watched videos on how to implement testing into Unity (courtesy of Bennett).
+
+# 01/10/2021 - 01/16/2021
+* Discussed with team about the future of the project.
+
+# 12/06/2020 - 01/09/2021
+* Winter break.
+
 # Week of 11/29/2020 - 12/05/2020
 * Worked with team on the POC video.
 
