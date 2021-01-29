@@ -165,4 +165,12 @@ Link to personal repo [here](https://github.com/SCCapstone/m3-SllimRevilo)
 * I added an unpause function
 * I fixed some issues with menus being open when they should not with the pause menu open
 * I changed some sprites to better match the overall look of the game
+## 01/28/2021
+* I added full music / SFX volume slider button support
+* I added a sell button to the upgrade UI
+* I adjusted code to allow for selling towers
+* I adjusted the audio manager to work with the new sound system
+* I fixed some new bugs with restarting a level due to pausing
+* I continued to adjust the UI to make it have a cohesive theme
+* I added an image to the upgrade UI
 
