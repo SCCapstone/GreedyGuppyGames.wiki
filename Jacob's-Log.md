@@ -1,6 +1,9 @@
 # [Personal Repo](https://github.com/SCCapstone/m3-Zark247)
-# 01/24/2020 - 01/30/2021
+# 01/31/2020 - 02/6/2021
 * ...
+
+# 01/24/2020 - 01/30/2021
+* Finished behavioral tests.
 
 # 01/17/2020 - 01/23/2021
 * Began work on testing.
