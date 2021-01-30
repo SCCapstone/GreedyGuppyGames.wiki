@@ -62,4 +62,5 @@ Started working on unit testing, letting Jacob handle most of the behavioral tes
 
 ### Jan 31, 2021:
 
-Learned more about edit mode tests in unity (where unit tests are run) and wrote another test. Realized that the initial test was written incorrectly as Monobehavior classes require a workaround to test properly. Implemented the work around and wrote a test that sees if enemies can take damage. Also added the Testing section to the project readme file. 
+Learned more about edit mode tests in unity (where unit tests are run) and wrote another test. Realized that the initial test was written incorrectly as Monobehavior classes require a workaround to test properly. Implemented the workaround and wrote a test that sees if enemies can take damage. Also added the Testing section to the project readme file. Worked with the rest of the team to get master ready for the testing release and then shipped. 
+
