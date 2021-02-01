@@ -55,3 +55,6 @@ Refamiliarize with unity and begin looking over the new enemy additions and desi
 
 **Week of 1/17 :**
 Starting working on the beetle enemy and seeing how it would work in relation to the specific bullets. Damage ignoring blasts or cannons.
+
+**Week of 1/24 :**
+Finished adding the beetle and made the beetle blast resist damage from the canons, created a specific class for the beetle as well.
