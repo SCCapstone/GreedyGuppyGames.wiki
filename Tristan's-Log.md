@@ -1,3 +1,6 @@
+# Week of 01/24/21 - 01/30/21:
+* Added upgrade checks to make sure support tower buffs don't stack, began working on implementing highest buff available checks.
+
 # Week of 01/18/21 - 01/23/21:
 * Implemented support tower to tower detection
 
