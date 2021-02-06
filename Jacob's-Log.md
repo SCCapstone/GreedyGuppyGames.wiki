@@ -1,11 +1,15 @@
 # [Personal Repo](https://github.com/SCCapstone/m3-Zark247)
-# 01/31/2020 - 02/6/2021
+# 02/07/2021 - 02/13/2021
 * ...
 
-# 01/24/2020 - 01/30/2021
+# 01/31/2021 - 02/06/2021
+* Started on Main Menu UI.
+* Had tons of fun with merge conflicts.
+
+# 01/24/2021 - 01/30/2021
 * Finished behavioral tests.
 
-# 01/17/2020 - 01/23/2021
+# 01/17/2021 - 01/23/2021
 * Began work on testing.
 * Watched videos on how to implement testing into Unity (courtesy of Bennett).
 
@@ -44,36 +48,36 @@
 * Added more to the Requirements page.  
 * Started another project for the research milestone.  
 
-# Week of 9/27/2020 - 10/03/2020
+# Week of 09/27/2020 - 10/03/2020
 * Wrote a large portion of the requirements page.
 * Continued working on tower defense tutorial.
 
-# Week of 9/20/2020 - 9/26/2020
+# Week of 09/20/2020 - 09/26/2020
 * Begin on Tower Defense tutorial project.
 * Added the wireframe images to the design page.
 * Fixed a few grammar issues and aligned text for the wireframe descriptions.
 
-# Week of 9/13/2020 - 9/19/2020
+# Week of 09/13/2020 - 09/19/2020
 * Began working on game project for personal repo.
 * Finished mini game tutorial.
 * Worked on Balsamiq wireframe for design milestone.
 
-# Week of 9/06/2020 - 9/12/2020
+# Week of 09/06/2020 - 09/12/2020
 * Finished Unity 2D game tutorial.
 * Continued working on Unity 3D game tutorial.
 * Gathered assets for design milestone.
 
-# Week of 8/30/2020 - 9/05/2020
+# Week of 08/30/2020 - 09/05/2020
 * Continued on Unity 2D game tutorial.
 * Started working on Unity 3D game tutorial.
-* Watched design process, team work, github issues videos.
+* Watched design process, team work, GitHub issues videos.
 * Created a persona with three short stories.
 * Started search for game assets.
 
-# Week of 8/23/2020 - 8/29/2020
+# Week of 08/23/2020 - 08/29/2020
 * Continued to work on Unity 2D game tutorial.
 * Watched a few Unity tutorial videos.
 * Contributed to my portion of the About Us page.
 
-# Week of 8/16/2020 - 8/22/2020
+# Week of 08/16/2020 - 08/22/2020
 * Began working on a Unity 2D game tutorial.
