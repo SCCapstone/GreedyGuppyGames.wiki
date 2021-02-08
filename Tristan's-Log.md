@@ -1,3 +1,6 @@
+# Week of 01/31/21 - 02/05/21:
+* Mostly dealt with a lot of git related headaches this week
+
 # Week of 01/24/21 - 01/30/21:
 * Added upgrade checks to make sure support tower buffs don't stack, began working on implementing highest buff available checks.
 
