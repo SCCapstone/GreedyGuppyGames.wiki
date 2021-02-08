@@ -8,6 +8,7 @@ Reviewing unity tutorials on tower defense games [here](https://www.youtube.com/
 Contributed my portion for the about us page. 
 Created a user persona and 3 stories after viewing the design process lecture. Continue watching tutorials of unity and finishing the tower defense tutorial series.
 
+
 **Week of 9/6:**
 Working on the design of several different dynamic enemies as well as their role in the game. Blender tutorials on how to create 3d models and assets that can be used in our game. Continuing to familiarize with unity
 
@@ -58,3 +59,6 @@ Starting working on the beetle enemy and seeing how it would work in relation to
 
 **Week of 1/24 :**
 Finished adding the beetle and made the beetle blast resist damage from the canons, created a specific class for the beetle as well.
+
+**Week of 2/31**
+Added damage resist as well as editing the mama class to do more damage to the base than basic enemies since it contains multiple
