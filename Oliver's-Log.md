@@ -173,4 +173,6 @@ Link to personal repo [here](https://github.com/SCCapstone/m3-SllimRevilo)
 * I fixed some new bugs with restarting a level due to pausing
 * I continued to adjust the UI to make it have a cohesive theme
 * I added an image to the upgrade UI
-
+# 02/01/2021 - 02/07/2021
+## 02/05/2021
+* Fixing a main scene merge conflict of doom
