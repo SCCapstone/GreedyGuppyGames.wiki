@@ -175,4 +175,9 @@ Link to personal repo [here](https://github.com/SCCapstone/m3-SllimRevilo)
 * I added an image to the upgrade UI
 # 02/01/2021 - 02/07/2021
 ## 02/05/2021
-* Fixing a main scene merge conflict of doom
+* I helped fix a main scene merge conflict of doom
+
+# 02/08/2021 - 02/14/2021
+## 02/11/2021
+* I added images to the upgrade UI
+* I added a kill count to the upgrade ui
