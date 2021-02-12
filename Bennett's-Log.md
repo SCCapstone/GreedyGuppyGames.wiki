@@ -66,4 +66,4 @@ Learned more about edit mode tests in unity (where unit tests are run) and wrote
 
 ### Feb 7, 2021:
 
-Began working on the drone enemy. We've been having trouble with merge conflicts so I also tried to help figure those out as well. 
+Began working on the drone enemy. We've been having trouble with merge conflicts so I also tried to help figure those out as well. Ran into an issue where the drone enemy required Chris to do some extra work on his end so while I wait for that I've started making other levels. Started level 2 (called Medium in scenes).
