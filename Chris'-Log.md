@@ -60,5 +60,8 @@ Starting working on the beetle enemy and seeing how it would work in relation to
 **Week of 1/24 :**
 Finished adding the beetle and made the beetle blast resist damage from the canons, created a specific class for the beetle as well.
 
-**Week of 2/31**
+**Week of 1/31**
 Added damage resist as well as editing the mama class to do more damage to the base than basic enemies since it contains multiple
+
+**Week of 2/7**
+Fixed my edits on enemies and beetle, the beetle was reverted in the big merge errors that we had with github so to solve this I added my changes directly to master. I also worked on creating an animator for the drone as well as animating the beetle.
