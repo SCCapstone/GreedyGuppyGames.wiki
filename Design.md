@@ -144,16 +144,16 @@ Below are the seven tower types we are planning on implementing with images and 
 
 | Trait 	| Description 	|  	|
 |-	|-	|-	|
-| Base Model 	| Gun 5 	|  	|
-| Bullet Type 	| Single Shot 	|  	|
-| Fire Rate 	| High 	|  	|
-| Projectile Speed 	| Medium 	|  	|
-| Cost 	| Medium 	|  	|
+| Base Model 	| Upwards 1 	|  	|
+| Bullet Type 	| - 	|  	|
+| Fire Rate 	| - 	|  	|
+| Projectile Speed 	| - |  	|
+| Cost 	| High |  	|
 | Upgrades 	| Tier 1 	| Tier 2 	|
-| Upgrade Model 	| Gun 8 	| Gun 9 	|
-| Upgrade 1 	| 2x Fire Rate 	| 4x Fire Rate 	|
-| Upgrade 2 	| Better Aim 	| More Pierce 	|
-| Upgrade 3 	| More Damage 	| Faster Fire Rate 	|
+| Upgrade Model 	| Upwards 3 	| Upwards 2 	|
+| Upgrade 1 	| Bigger Range 	| Boosts Range of Towers 	|
+| Upgrade 2 	| Cheaper Towers in Range 	| Boost Missile / Attack Speed 	|
+| Upgrade 3 	| Make more money 	| can hit all types of enemies 	|
 
 ### Enemy Design
 Below are the designs for the enemies that we are planning on implementing. The enemies are from [Meshtint Studio](https://assetstore.unity.com/publishers/3867) and from [Autarca](https://assetstore.unity.com/publishers/34336). The links to the packs we used specifically are [here](https://assetstore.unity.com/packages/3d/characters/creatures/polygonal-alien-magantis-120098), [here](https://assetstore.unity.com/packages/3d/characters/creatures/polygonal-alien-horror-120690), [here](https://assetstore.unity.com/packages/3d/characters/creatures/meshtint-free-polygonal-metalon-151383), and [here](https://assetstore.unity.com/packages/3d/vehicles/space/alien-ships-pack-131137).
