@@ -1,3 +1,6 @@
+# Week of 02/06/21 - 02/12/21:
+* More support tower headaches
+
 # Week of 01/31/21 - 02/05/21:
 * Mostly dealt with a lot of git related headaches this week
 
