@@ -1,6 +1,9 @@
 # [Personal Repo](https://github.com/SCCapstone/m3-Zark247)
-# 02/14/2021 - 02/20/2021
+# 02/21/2021 - 02/27/2021
 * ...
+
+# 02/14/2021 - 02/20/2021
+* Finished Main Menu Scene (all panels are finished)
 
 # 02/07/2021 - 02/13/2021
 * Mostly finished the Main Menu UI. Need to add the panels for the settings and achievement buttons.
