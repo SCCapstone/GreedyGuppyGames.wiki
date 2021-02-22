@@ -65,3 +65,7 @@ Added damage resist as well as editing the mama class to do more damage to the b
 
 **Week of 2/7**
 Fixed my edits on enemies and beetle, the beetle was reverted in the big merge errors that we had with github so to solve this I added my changes directly to master. I also worked on creating an animator for the drone as well as animating the beetle.
+
+
+**Week of 2/14**
+Added carrier as well as adding a pooler system instead of instantiating and deleting the enemies that the carrier creates.
