@@ -181,3 +181,25 @@ Link to personal repo [here](https://github.com/SCCapstone/m3-SllimRevilo)
 ## 02/11/2021
 * I added images to the upgrade UI
 * I added a kill count to the upgrade ui
+
+# 02/15/2021 - 02/21/2021
+## 02/18/2021
+* I changed the bullets functionality
+## 02/19/2021
+* I added tower descriptions to the towers in the shop
+* I added pierce 
+* I edited the basic tower to use pierce
+* I added prices to the towers in the shop
+* I edited the effect for the cannon
+* I rebalanced some of the cannon stats
+## 02/20/2021
+* I added shrapnel to the cannon tower
+## 02/21/2021
+* I added a tracking feature to the cannon tower
+
+# 02/22/2021 - 02/28/2021
+## 02/22/2021
+* I added another unit test for an enemy dying
+* I updated a previous test for use with the new scene
+## 02/23/2021
+* I made slight changes to the unit test from yesterday
