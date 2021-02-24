@@ -202,4 +202,5 @@ Link to personal repo [here](https://github.com/SCCapstone/m3-SllimRevilo)
 * I added another unit test for an enemy dying
 * I updated a previous test for use with the new scene
 ## 02/23/2021
-* I made slight changes to the unit test from yesterday
+* I condensed the play mode tests to be shorter while accomplishing the same thing
+* I added a new shrapnel test
