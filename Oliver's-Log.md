@@ -204,3 +204,6 @@ Link to personal repo [here](https://github.com/SCCapstone/m3-SllimRevilo)
 ## 02/23/2021
 * I condensed the play mode tests to be shorter while accomplishing the same thing
 * I added a new shrapnel test
+## 02/25/2021
+* I added a game won screen
+* I edited the other menus to work together
