@@ -207,3 +207,13 @@ Link to personal repo [here](https://github.com/SCCapstone/m3-SllimRevilo)
 ## 02/25/2021
 * I added a game won screen
 * I edited the other menus to work together
+## 02/27/2021
+* I added spraying to the machine guns
+* I added a win condition / screen
+* I made some balance changes to some towers
+* I changed how targeting works for towers
+* I changed how spawning works
+## 02/28/2021
+* I made carrier towers not stop spawning enemies
+* I fixed the enemy play test after breaking it
+* I added the shops into the other scenes
