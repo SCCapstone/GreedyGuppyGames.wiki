@@ -1,6 +1,10 @@
 # [Personal Repo](https://github.com/SCCapstone/m3-Zark247)
-# 02/21/2021 - 02/27/2021
+# 02/28/2021 - 03/06/2021
 * ...
+
+# 02/21/2021 - 02/27/2021
+* Finished modifying the wave spawner, now utilizes each enemy type.
+* Finished adding in Level 3.
 
 # 02/14/2021 - 02/20/2021
 * Finished Main Menu Scene (all panels are finished)
