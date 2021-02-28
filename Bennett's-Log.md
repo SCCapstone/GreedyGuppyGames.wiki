@@ -67,3 +67,15 @@ Learned more about edit mode tests in unity (where unit tests are run) and wrote
 ### Feb 7, 2021:
 
 Began working on the drone enemy. We've been having trouble with merge conflicts so I also tried to help figure those out as well. Ran into an issue where the drone enemy required Chris to do some extra work on his end so while I wait for that I've started making other levels. Started level 2 (called Medium in scenes).
+
+### Feb 14, 2021:
+
+Started working on the flame tower and level two. Finished creating the drone enemy.
+
+### Feb 21, 2021:
+
+Reworked how the particle system for the flame tower worked. Also animated the drone enemy (it didn't have animations before). Finished creating level two.
+
+### Feb 28, 2021:
+
+Finished the flame tower to meet beta requirements. Will probably go back and improve the DOT effect. Helped meet with the team and finish up the beta build.
