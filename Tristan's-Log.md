@@ -1,3 +1,10 @@
+# Week of 02/20/21 - 02/26/21:
+* Completed electric tower coding, began working on effects
+
+# Week of 02/13/21 - 02/19/21:
+* Began work on electric tower
+
+
 # Week of 02/06/21 - 02/12/21:
 * More support tower headaches
 
