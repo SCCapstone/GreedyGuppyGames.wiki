@@ -69,3 +69,7 @@ Fixed my edits on enemies and beetle, the beetle was reverted in the big merge e
 
 **Week of 2/14**
 Added carrier as well as adding a pooler system instead of instantiating and deleting the enemies that the carrier creates.
+
+
+**Week of 2/21**
+Finishing up the scorp and beetle enemies as well as adding the animation for these enemies. Progress toward the beta build
