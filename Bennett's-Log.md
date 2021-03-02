@@ -79,3 +79,7 @@ Reworked how the particle system for the flame tower worked. Also animated the d
 ### Feb 28, 2021:
 
 Finished the flame tower to meet beta requirements. Will probably go back and improve the DOT effect. Helped meet with the team and finish up the beta build.
+
+### March 7, 2021:
+
+Created a google survey to gather feedback from beta testers.
