@@ -1,6 +1,10 @@
 # [Personal Repo](https://github.com/SCCapstone/m3-Zark247)
-# 02/28/2021 - 03/06/2021
+# 03/07/2021 - 03/06/2021
 * ...
+
+# 02/28/2021 - 03/06/2021
+* Made an online build of our beta so that users can play (https://zark247.github.io/AstrovibeAttackpodBeta/).
+* Fixed support tower kill count.
 
 # 02/21/2021 - 02/27/2021
 * Finished modifying the wave spawner, now utilizes each enemy type.
