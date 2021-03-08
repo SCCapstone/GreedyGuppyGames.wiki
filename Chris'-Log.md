@@ -73,3 +73,6 @@ Added carrier as well as adding a pooler system instead of instantiating and del
 
 **Week of 2/21**
 Finishing up the scorp and beetle enemies as well as adding the animation for these enemies. Progress toward the beta build
+
+**Week of 2/28**
+Finishing up the beta build working on creating consumables (items that you can place on the map to do instant damage)
