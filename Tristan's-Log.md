@@ -1,3 +1,6 @@
+# Week of 02/27/21 - 03/05/21:
+* Started working on laser tower bugs
+
 # Week of 02/20/21 - 02/26/21:
 * Completed electric tower coding, began working on effects
 
