@@ -76,3 +76,6 @@ Finishing up the scorp and beetle enemies as well as adding the animation for th
 
 **Week of 2/28**
 Finishing up the beta build working on creating consumables (items that you can place on the map to do instant damage)
+
+**Week of 3/7**
+Added bomb consumable to the game that explodes after 3 seconds on the stage
