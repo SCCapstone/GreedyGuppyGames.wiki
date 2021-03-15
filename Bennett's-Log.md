@@ -83,3 +83,7 @@ Finished the flame tower to meet beta requirements. Will probably go back and im
 ### March 7, 2021:
 
 Created a google survey to gather feedback from beta testers.
+
+### March 14, 2021:
+
+Added sounds to the flame tower and also turned the audio manager into a prefab that works in all scenes without being a unique object. 
