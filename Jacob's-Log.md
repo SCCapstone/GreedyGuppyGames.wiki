@@ -1,6 +1,12 @@
 # [Personal Repo](https://github.com/SCCapstone/m3-Zark247)
-# 03/07/2021 - 03/06/2021
+# 03/21/2021 - 03/27/2021
 * ...
+
+# 03/14/2021 - 03/20/2021
+* Added sound effect to electric tower.
+
+# 03/07/2021 - 03/13/2021
+* Found some electric tower sound effects.
 
 # 02/28/2021 - 03/06/2021
 * Made an online build of our beta so that users can play (https://zark247.github.io/AstrovibeAttackpodBeta/).
