@@ -79,3 +79,6 @@ Finishing up the beta build working on creating consumables (items that you can 
 
 **Week of 3/7**
 Added bomb consumable to the game that explodes after 3 seconds on the stage
+
+**Week of 3/14**
+Finishing up bomb prefab and fixing it from the merge, made it actually visible started working on spike consumables
