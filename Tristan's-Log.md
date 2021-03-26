@@ -1,3 +1,13 @@
+# Week of 03/20/21 - 03/26/21:
+* Continued work on electric tower effect
+
+# Week of 03/13/21 - 03/19/21:
+* Continued work on electric tower effect
+
+# Week of 03/06/21 - 03/12/21:
+* Finished laser tower
+* Began working on electric tower effect
+
 # Week of 02/27/21 - 03/05/21:
 * Started working on laser tower bugs
 
