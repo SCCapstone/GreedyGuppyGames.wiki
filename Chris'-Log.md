@@ -15,6 +15,8 @@ Working on the design of several different dynamic enemies as well as their role
 **Week of 9/13 :**
 Finishing up gathering enemy assets and begin designing what their role would be ie: health speed. Continued unity tutorials.
 
+
+
 **Week of 9/20 :**
 Displayed enemy assets purchased on unity store and begin editing them with the different animations and walk cycles. Continuing the unity tutorials and making my smaller version for the personal research milestone. Worked on possible enemy death animations and working in mechanim for these enemies.
 
@@ -82,3 +84,6 @@ Added bomb consumable to the game that explodes after 3 seconds on the stage
 
 **Week of 3/14**
 Finishing up bomb prefab and fixing it from the merge, made it actually visible started working on spike consumables
+
+**Week of 3/21**
+Continuing work on spike comsumables
