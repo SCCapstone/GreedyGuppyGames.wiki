@@ -1,6 +1,11 @@
 # [Personal Repo](https://github.com/SCCapstone/m3-Zark247)
-# 03/21/2021 - 03/27/2021
+
+# 03/28/2021 - 04/03/2021
+* Added in save/load/delete functionality.
 * ...
+
+# 03/21/2021 - 03/27/2021
+* Research for implementing achievements.
 
 # 03/14/2021 - 03/20/2021
 * Added sound effect to electric tower.
