@@ -217,3 +217,18 @@ Link to personal repo [here](https://github.com/SCCapstone/m3-SllimRevilo)
 * I made carrier towers not stop spawning enemies
 * I fixed the enemy play test after breaking it
 * I added the shops into the other scenes
+# 03/01/2021 - 03/07/2021
+## 03/01/2021
+* I added range indicators to the towers
+## 03/02/2021
+* I made the electric tower count kills correctly
+# 03/08/2021 - 03/14/2021
+## 03/09/2021
+* I added the ability to hover descriptions in the shop
+## 03/11/2021
+* I made some minor balance changes
+# 03/15/2021 - 03/21/2021
+## 03/19/2021
+* I helped start ideas for balance changes
+# 03/22/2021 - 03/28/2021
+# 03/29/2021 - 04/04/2021
