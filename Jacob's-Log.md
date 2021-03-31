@@ -2,7 +2,7 @@
 
 # 03/28/2021 - 04/03/2021
 * Added in save/load/delete functionality.
-* ...
+* Added in achievements.
 
 # 03/21/2021 - 03/27/2021
 * Research for implementing achievements.
