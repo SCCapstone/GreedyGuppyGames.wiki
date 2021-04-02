@@ -1,3 +1,6 @@
+# Week of 03/27/21 - 03/02/21:
+* Finished electric tower effect
+
 # Week of 03/20/21 - 03/26/21:
 * Continued work on electric tower effect
 
