@@ -91,3 +91,11 @@ Added sounds to the flame tower and also turned the audio manager into a prefab 
 ### March 21, 2021:
 
 Added sounds to the laser tower. 
+
+### March 28, 2021:
+
+Worked on balancing the game and tried adding enemy death sounds. 
+
+### April 4, 2021:
+
+Did a lot of work to balance the game. See #205 for exact changes, as there is a lot. 
