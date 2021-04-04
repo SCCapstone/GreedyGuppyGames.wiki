@@ -98,4 +98,4 @@ Worked on balancing the game and tried adding enemy death sounds.
 
 ### April 4, 2021:
 
-Did a lot of work to balance the game. See #205 for exact changes, as there is a lot. 
+Did a lot of work to balance the game. See #205 for exact changes, as there is a lot. Also added a "help" button to the level UI that provides a short description of how to play the game. Lastly, Oliver and I recorded and implemented enemy death sounds. 
