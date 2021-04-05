@@ -86,4 +86,7 @@ Added bomb consumable to the game that explodes after 3 seconds on the stage
 Finishing up bomb prefab and fixing it from the merge, made it actually visible started working on spike consumables
 
 **Week of 3/21**
-Continuing work on spike comsumables
+Continuing work on spike consumables
+
+**Week of 3/28**
+Finishing spike consumables and merging it for the release candidate, fixing some errors with the merge and code getting rolled back. 
