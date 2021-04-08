@@ -90,3 +90,6 @@ Continuing work on spike consumables
 
 **Week of 3/28**
 Finishing spike consumables and merging it for the release candidate, fixing some errors with the merge and code getting rolled back. 
+
+**Week of 4/4**
+Started looking at our assigned team's game and assesing it and the bugs, and playtesting our game looking for bugs.
