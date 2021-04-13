@@ -232,3 +232,22 @@ Link to personal repo [here](https://github.com/SCCapstone/m3-SllimRevilo)
 * I helped start ideas for balance changes
 # 03/22/2021 - 03/28/2021
 # 03/29/2021 - 04/04/2021
+## 04/03/2021
+* I added camera controller for the scene
+* I helped add sounds to enemies
+* I added buttons for the consumables in the shop
+* I added price functionality to consumables
+* I fixed bugs with enemies dying
+## 04/04/2021
+* I edited functionality on the maps to make consumables work everywhere
+* I edited the hover text on the shop buttons
+* I fixed a damage bug with the mama
+* I added an effect for the consumable bombs
+* I edited the drone health
+* I helped convince Bennett that we needed our Greedy Guppy in our splash screen
+# 04/05/2021 - 04/11/2021
+## 04/09/2021
+* I fixed a small bug causing winning a game to not be possible
+# 04/12/2021 - 04/18/2021
+# 04/19/2021 - 04/25/2021
+# 04/26/2021 - 05/02/2021
