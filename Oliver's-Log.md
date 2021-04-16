@@ -249,5 +249,8 @@ Link to personal repo [here](https://github.com/SCCapstone/m3-SllimRevilo)
 ## 04/09/2021
 * I fixed a small bug causing winning a game to not be possible
 # 04/12/2021 - 04/18/2021
+## 04/16/2021
+* I added a fast forward button and functionality
+* I took out the end game backdoor
 # 04/19/2021 - 04/25/2021
 # 04/26/2021 - 05/02/2021
