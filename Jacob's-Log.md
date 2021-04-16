@@ -1,7 +1,13 @@
 # [Personal Repo](https://github.com/SCCapstone/m3-Zark247)
 
-# 04/04/2021 - 04/10/2021
+#04/18/2021 - 04/24/2021
 * ...
+
+#04/11/2021 - 04/17/2021
+* Finalized the 1.0 release.
+
+# 04/04/2021 - 04/10/2021
+* QA testing on Logic Games project.
 
 # 03/28/2021 - 04/03/2021
 * Added in save/load/delete functionality.
