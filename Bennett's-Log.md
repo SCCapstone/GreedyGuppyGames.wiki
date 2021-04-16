@@ -103,3 +103,7 @@ Did a lot of work to balance the game. See #205 for exact changes, as there is a
 ### April 11, 2021:
 
 Worked on QA for the project we've been assigned.
+
+### April 18, 2021:
+
+Fixed laser and basic tower upgrade mixup/pierce mechanic clarity. Also modified the double pipe prefab so you can no longer shoot under it. 
