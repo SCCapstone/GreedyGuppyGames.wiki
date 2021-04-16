@@ -1,3 +1,9 @@
+# Week of 03/10/21 - 03/16/21
+* Worked on fixing our own QA issues.
+
+# Week of 03/03/21 - 03/09/21
+* QA Issues
+
 # Week of 03/27/21 - 03/02/21:
 * Finished electric tower effect
 
