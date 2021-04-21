@@ -1,7 +1,9 @@
 # [Personal Repo](https://github.com/SCCapstone/m3-Zark247)
-
 # 04/18/2021 - 04/24/2021
 * ...
+
+# 04/18/2021 - 04/24/2021
+* Worked on the website.
 
 # 04/11/2021 - 04/17/2021
 * Finalized the 1.0 release.
