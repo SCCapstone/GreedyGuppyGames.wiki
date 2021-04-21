@@ -107,3 +107,7 @@ Worked on QA for the project we've been assigned.
 ### April 18, 2021:
 
 Fixed laser and basic tower upgrade mixup/pierce mechanic clarity. Also modified the double pipe prefab so you can no longer shoot under it. 
+
+### April 18, 2021:
+
+Added a sound for when an enemy damages the player's base, added a portal that the enemies spawn from, and changed the color of the human's base. Also started working on the script for the demo vid.
