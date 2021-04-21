@@ -93,3 +93,8 @@ Finishing spike consumables and merging it for the release candidate, fixing som
 
 **Week of 4/4**
 Started looking at our assigned team's game and assesing it and the bugs, and playtesting our game looking for bugs.
+
+**Week of 4/11**
+Changing bomb tower values and playtesting for LogicGames
+
+**Week of 4/18**
