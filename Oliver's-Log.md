@@ -252,5 +252,14 @@ Link to personal repo [here](https://github.com/SCCapstone/m3-SllimRevilo)
 ## 04/16/2021
 * I added a fast forward button and functionality
 * I took out the end game backdoor
+* I added the website to the repo
+## 04/17/2021
+* I added the website to the repo
+* I added all pages for the website
+* I set up the basic function of the home page
 # 04/19/2021 - 04/25/2021
+## 04/19/2021
+* I fixed a bug with the pause menu not working as intended
+## 04/21/2021
+* I added more functionality for the home page on the website
 # 04/26/2021 - 05/02/2021
