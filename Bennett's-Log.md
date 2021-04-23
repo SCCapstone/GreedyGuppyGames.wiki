@@ -110,4 +110,4 @@ Fixed laser and basic tower upgrade mixup/pierce mechanic clarity. Also modified
 
 ### April 25, 2021:
 
-Added a sound for when an enemy damages the player's base, added a portal that the enemies spawn from, and changed the color of the human's base. Also started working on the script for the demo vid.
+Added a sound for when an enemy damages the player's base, added a portal that the enemies spawn from, and changed the color of the human's base. Also helped film and edit the demo video.
