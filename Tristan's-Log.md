@@ -1,3 +1,6 @@
+# Week of 04/17/21 - 04/23/21
+* Completed the website, final build, and video demo showcase with the rest of the team.
+
 # Week of 04/10/21 - 04/16/21
 * Worked on fixing our own QA issues.
 
