@@ -98,3 +98,5 @@ Started looking at our assigned team's game and assesing it and the bugs, and pl
 Changing bomb tower values and playtesting for LogicGames
 
 **Week of 4/18**
+Playtesting and all that! 
+Completing the final version and working on the video / website.
