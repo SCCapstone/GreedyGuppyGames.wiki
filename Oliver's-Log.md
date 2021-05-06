@@ -264,4 +264,3 @@ Link to personal repo [here](https://github.com/SCCapstone/m3-SllimRevilo)
 * I added more functionality for the home page on the website
 ## 04/23/2021
 * I helped do the final presentation
-# 04/26/2021 - 05/02/2021
